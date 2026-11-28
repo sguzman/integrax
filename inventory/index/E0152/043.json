@@ -1,0 +1,81 @@
+{
+  "factors": [
+    {
+      "p": "39bab93330b1b2903a32b6b832b930ba3ab93296103932b33632b1ba34b7339",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:21956",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "47936115e4dfc653074a21fe5d0e33dfcf37b28f8ee884bf544d59681219b99",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:13361",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "b4feeb149bbfd7500cd91d8807f42a3dfb5a5e7d2bf980caa13a65ac0b84517",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:3665",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "bc353c38029bfc3599024f6b4c357904d29bef689a029bd29e729e6904fdf79",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:27851",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1510139393a737b93a3432b0b9ba32b9371020ba3630b73a34b19027b1b2b0b7",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:6739",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1da2bc383630b4b734b733902ab3b0b73230b71034b73a32b93b32b73a34b7b7",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20666",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2e3299aac768f80ff62b61de3e1d40f0ec9f565abedcd5a614aade4afdc1c041",
+      "quality": "probable-prime",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:18659",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    }
+  ]
+}

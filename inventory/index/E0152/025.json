@@ -1,0 +1,3665 @@
+{
+  "factors": [
+    {
+      "p": "b8f76904e765",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24060",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ba59ac679e55",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5979",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "bfd8c9e5b399",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:19761",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "c317e0c51b5b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24558",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24557",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d0b5c021fad9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:15704",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d2a95ed09359",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:2708",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d7419bc3a14b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:13618",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "da5058bb1157",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:10550",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "dcbc88d9446d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:12892",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "de4a2cdf5607",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:3032",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:3039",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:22580",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:22686",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:22694",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "e0916e36f37b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:21781",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:9215",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "e411762504b7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20535",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "e5d824b6610d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:27972",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "e6879d6e748d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:19095",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ec81e1a88b01",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:16527",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:5600",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:5681",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:6431",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:7799",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:15846",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:16576",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:16599",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:18163",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:23472",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:25822",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:25849",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:27841",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:27882",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:27962",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "edc15a72c28f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:11523",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ef2451a0cd5d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:1357",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "efb470c9f755",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:19894",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:19893",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23321",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23320",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "f3a1f189b3c1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:17791",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "f51ca7bf18b1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:14137",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "f955eb78eeaf",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:230",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "fa0dd10f3c1b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:25764",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "10555a12f0cc9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:372",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "109e6f8731d45",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:23044",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "10bf5e602c611",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:14999",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "114236a85175b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:4121",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "11477a99c7027",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:17181",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "117cf1f0b0653",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:12211",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12060f9fda237",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:933",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "121186379805d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:9148",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1219f896eccc3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:729",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12708040c5c47",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:4759",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "127e57928867d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:21020",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1292e9f678e13",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:14010",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12a9b314904e5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:13396",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12ae3fb734b91",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:292",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12b00d37f6759",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:14053",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12b2a2338a18f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:1712",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:2019",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:2175",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12e904e6bdc9b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:6105",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "12f6566b8355f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:7096",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1329af5a71b95",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:19953",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23382",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1358887f2da9f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:18898",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "13af02e5a0185",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:25289",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "13fd86785b815",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:7883",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:21957",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:7381",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:9926",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "140a82ed4cc0b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:27314",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "144269dd8da5d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:4191",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "146a2e19f6027",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:22171",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "14968333b7e6b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:9879",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "149d22b05d977",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:10999",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "15184c5a3cf57",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4657",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "152d434a9d211",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:20598",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "158da551d7531",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:316",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "15ba7c2aec977",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:15082",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "15d1bb711b723",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:8164",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:8325",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:9128",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:18334",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1608b9fa0f821",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:18660",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "163e14c3e8427",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:10073",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:10078",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "16cb583014d37",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:15010",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "16f6e0e25c8dd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:322",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:14019",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "16fb3d681c555",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:6831",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "171b06e19b4fb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:3007",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:3373",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "17474a9d42e85",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:18274",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "18439b2b79243",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:22519",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1849301db6759",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:22838",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "184d6fe6f785b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:23312",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1850379f3dc07",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:12355",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "185161dd056b7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:23553",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "18fe833150a4b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:3892",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:9776",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1934c8a0f4323",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:15694",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "194da837770cb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:19815",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "195c8dc721883",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:16935",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "19746ac3872c7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:15768",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "19ca48b4d56d1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:22745",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1a1f837d1c1a1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:25444",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1a41516a3e9a3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:2846",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1a5e6dc07cbab",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:3426",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1a873806b4901",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:26487",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1a935e8014d65",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5566",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1a9b293ad0879",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:18535",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:18564",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:19042",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:19071",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1acacd43d1c0f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:23534",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1adcdcb3d0319",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:16894",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1b3c768cba415",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:9759",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1b4264f27bbb7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24450",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1b8a82adea9bb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:3197",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1b9a493db59c9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:9790",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1c9b47f0ab287",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20732",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:20812",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24977",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1ca4535cc0d41",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:9080",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:9135",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1cb4df3fdd669",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:18484",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21401",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1d9982a7afcb5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:25692",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1e225f43c8a67",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:3098",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1e39e2d2035f5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:2355",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "1f28132e2749b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:26339",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "209ff12649cbb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:4170",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "214f9c058aaff",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:20696",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "21a00346d25cd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:18315",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "21a27fd6633ef",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:25880",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "21b2598dc4fab",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:17368",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "22725fa175785",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:8428",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "22758d6b72f73",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:3796",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "22ed07cb9d5af",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4389",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "23219fd96671f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:23341",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23340",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "247a4ebd7da35",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:23616",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2493b69039b79",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:23085",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:23134",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "263dd829094e9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:11334",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "26d4d2428a9c1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:11278",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2713be10b7e89",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:14568",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "273b145645dc9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:6055",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "27604ddb9a521",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4682",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:12093",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2793f7a5cd029",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:3038",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:9395",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "27f68909bf163",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:3886",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2827748b54cdf",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:22466",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "28f97ea5e667f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:5295",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:5670",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "29882547b5df5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:17642",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2aa7262314971",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:2071",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2b38680cc14b5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:19851",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2bdd05892486b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:21437",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2c11d119e2569",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:21016",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2c21397dab0b1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:24325",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2c46db8088821",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:6556",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2c7eb9b3b36e9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:12905",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2d7157321ca3b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:232",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:10838",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2d75ba25be953",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24073",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2d9795910d96f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:26497",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2e3becdfc3a87",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:7808",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2e4c944649f5d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:1720",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:3309",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:9184",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:10335",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2e61453f25f61",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:19167",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2e729d4d4b7cb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:4077",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:4133",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:4441",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:25427",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "2ee0351516691",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:21193",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "30df21d49e54f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4303",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "31bdc704c7ea3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:27236",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "32279988e571d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21387",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3315977209c31",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:12317",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "33347ee78789b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:26794",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3366c7dc448df",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:2229",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:2532",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:3447",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:4981",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:5079",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:9405",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:10056",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:10817",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:11344",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:12837",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:13778",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:14120",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:17216",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:17529",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:17596",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:17792",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20269",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20373",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20723",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20775",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20828",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20896",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20934",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20990",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21016",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21056",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21144",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21150",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21330",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21742",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:21938",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:22277",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:22659",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:23033",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:23231",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:24685",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:25732",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:25799",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27281",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27290",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27700",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "33c40ebc89a89",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:16935",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:16981",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3428c282dd4c3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:23188",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "343470ae2c5af",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21569",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3459fea4bedbf",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:2822",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:2851",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "369e0de189c9f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4413",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3732df418fa6b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:2165",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3769bf3d5a171",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:25558",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:25599",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "37ff93df4895f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20755",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3815779367a5b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:11116",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "38b634be479a7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:6880",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "395596cc918db",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:9676",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3ab15155be953",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:17449",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3b3b20ea12c77",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:18433",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3b6ac2ba889c1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:27137",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3c20c3a643f01",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:7650",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3cb366ea999d7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:24423",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "3ceffd8032db7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:15529",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "41283e5d7e41d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:6153",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "41f7b0c9f839f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:14310",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:24599",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "42332b8f0afa9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:18528",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "42b7db84eb54d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:399",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "431f83aaa2335",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24592",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "43c7f2a03e7a5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:7589",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "441c887be622f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:28794",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4465168eade0d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:19916",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4583c4771985f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:1162",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "45fa690de0643",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:5256",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4600ea7daf02d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:9404",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4752eb9bf87cb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:422",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "47d3400ac2b89",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:20050",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "496bf92f16ca9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4043",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4a09d399fca03",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:136",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4a69a4dec77af",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:4720",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4b7a2f16271ad",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:17774",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4c855922022af",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:28563",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4e17f9460c51b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:27270",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4eb765f95efdd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:21649",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "4edf64e7f9855",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:28784",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "5072c43e27c59",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5056",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:9683",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "51b527f25f9ef",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:4892",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:14327",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "51bd8606e5ed1",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21468",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "5210ca45dbedb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:18544",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:19052",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "52680ed59a50b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:19932",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23361",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23511",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23886",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24025",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24307",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24442",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24578",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "5e75cf2b4316d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5639",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "5f3544c9d6253",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21500",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "60f7fcaca05c5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5215",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:24849",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6132f408c9223",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:23525",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "63053f0b72699",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24321",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "63143d323dd31",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:2171",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "632643f288911",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:2113",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6363e285c4a27",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:4415",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "652c485bf196d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:22733",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6812a2cc1124f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20714",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:20713",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6b9c45d76f8cd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:19744",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6be5fcd6217b3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:23866",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:23865",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6c4f6aaabd3ab",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:16774",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6d68ad6f1eb01",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:12199",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6d83cf0bd8a25",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:15409",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6de9f1e885dc9",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21151",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6f1a52424718b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:12154",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:12177",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:12184",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:16614",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "6f95df1822265",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:816",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "7000ff89bf941",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5208",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "7130139c617bd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:21335",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "726567726f757",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21249",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "7444599f0297d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:16154",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:25183",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "74c7d74e98a89",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:22084",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "75619cf7472fd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:11666",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:23727",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "756c7448fc14d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:93",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "773419f576183",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:9056",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "77a476a527a01",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20668",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:24919",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "79b737951a33d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:25756",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "7a07604c75795",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:8368",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "7a5926ab95743",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:13469",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "802874f9b4af5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:22647",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "8034695542a29",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:13802",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:16066",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "817b98d11897b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:7291",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:7441",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:7528",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:9337",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "819123007098b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:11612",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "829bc77001c23",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:14013",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "83ba16ea284ed",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:1152",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "83c5433eeb71d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:25631",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "87b5813a46c8b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:9643",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:11790",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:5032",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "884b478d6fa37",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:11357",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "8ae15ae54946b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:14918",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "8e15b10704689",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:22663",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "8e192a556437f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:11124",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:19434",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "95e1e5e9f0873",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:15106",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "95ebbee3b1b93",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:16629",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "97e0663fc9b1d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:9573",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "9d4c1feb57645",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:25213",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "9dfcde2fca789",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:7163",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "9e9e9ea4f0e43",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:25500",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:25540",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "9f72e396e4c39",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:8765",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "a24457098e3d3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:8730",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:18754",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:24052",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:25463",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "a40a11ee121a5",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:22325",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "a62320a9000bf",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:19319",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "a754f6fdc891b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:25114",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ad7831dd96015",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:2106",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "aded2bbb43df7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:7432",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:12398",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ae7c51fa2619f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:12983",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "aee620cb57cd3",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:22760",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "b08be121981f7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:12243",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "b1ef2dbc16369",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:14408",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ba5be70d7f18b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:176",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:668",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:947",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:4527",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:7157",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:9043",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:16961",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:17016",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:17035",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:18940",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:18963",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "bb4f4157da8bd",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:24519",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:24531",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "bbd3dbb3b8557",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:5370",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "bf9f579f99dfb",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:2581",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "c4662449a609b",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:20584",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "c4a2fad110add",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:6149",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:934554598:10489",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "c57a133a07d33",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:21192",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:26994",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:28455",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "c9a53ed0c0371",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:19482",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:19490",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "ca0899074e283",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:12552",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "cc355225592db",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:17077",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:17655",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "cee77efdadf0f",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:18995",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d0541c0c60fbf",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:595",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:594",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:600718181:593",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d072d3ef6eff7",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:1131",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:4946",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:5836",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:9780",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:10075",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:14571",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:20278",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:22096",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:23480",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:24878",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:26423",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:26425",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:26469",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:26596",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:26810",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27153",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27370",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27563",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27710",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27763",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d129e74a83a9d",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:8447",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d1847ad16e417",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:1814",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d42cae5f42a55",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:27983",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27982",
+          "e": 1,
+          "source": "E0152"
+        },
+        {
+          "id": "enwik9:204075045:27981",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d46ae46afadad",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:10269",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "d763aa3da0a09",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:934554598:24215",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "db361d6e0ee81",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:11941",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "e3ae99b19f101",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:204075045:12425",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    },
+    {
+      "p": "e60f2b9968923",
+      "quality": "prime64",
+      "occurrences": [
+        {
+          "id": "enwik9:600718181:12991",
+          "e": 1,
+          "source": "E0152"
+        }
+      ]
+    }
+  ]
+}
