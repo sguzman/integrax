@@ -1,0 +1,258 @@
+{
+  "experiment": "E0153",
+  "revision": "9742b65a144496ade1c405cbc279fc739e48455b",
+  "run_id": 46170955372,
+  "corpus_sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+  "indexed_objects": 373146,
+  "known_factors": 58562,
+  "command": "timeout --kill-after=10s 1500s nix develop --no-update-lock-file --command node --max-old-space-size=3072 experiments/xml/inventory-scale-closure.mjs data/enwik9",
+  "nix_version": "nix (Nix) 2.35.6",
+  "node_version": "v24.22.3",
+  "wall_seconds": 1451.31,
+  "peak_rss_kib": 2551136,
+  "summary": {
+    "event": "COFACTOR_SUMMARY",
+    "loaded": 373146,
+    "partial": 56414,
+    "known_factors": 58562,
+    "improved": 262,
+    "completed": 4,
+    "parent_improved": 258,
+    "bits_removed": 4531,
+    "by_kind": {
+      "lexical": {
+        "objects": 394,
+        "improved": 0,
+        "before_bits": 56773,
+        "after_bits": 56773,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "title": {
+        "objects": 48,
+        "improved": 0,
+        "before_bits": 10491,
+        "after_bits": 10491,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "id": {
+        "objects": 89,
+        "improved": 0,
+        "before_bits": 9325,
+        "after_bits": 9325,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "timestamp": {
+        "objects": 54,
+        "improved": 2,
+        "before_bits": 17543,
+        "after_bits": 17511,
+        "bits_removed": 32,
+        "unique_improved_values": 2
+      },
+      "username": {
+        "objects": 34,
+        "improved": 0,
+        "before_bits": 7268,
+        "after_bits": 7268,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "contributor": {
+        "objects": 54,
+        "improved": 0,
+        "before_bits": 36996,
+        "after_bits": 36996,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "comment": {
+        "objects": 48,
+        "improved": 0,
+        "before_bits": 26527,
+        "after_bits": 26527,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "phrase": {
+        "objects": 31320,
+        "improved": 15,
+        "before_bits": 4269894,
+        "after_bits": 4269632,
+        "bits_removed": 262,
+        "unique_improved_values": 15
+      },
+      "sentence": {
+        "objects": 9992,
+        "improved": 137,
+        "before_bits": 7211107,
+        "after_bits": 7208808,
+        "bits_removed": 2299,
+        "unique_improved_values": 136
+      },
+      "paragraph": {
+        "objects": 7004,
+        "improved": 101,
+        "before_bits": 7319364,
+        "after_bits": 7317676,
+        "bits_removed": 1688,
+        "unique_improved_values": 100
+      },
+      "article": {
+        "objects": 54,
+        "improved": 0,
+        "before_bits": 7568927,
+        "after_bits": 7568927,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "text": {
+        "objects": 54,
+        "improved": 0,
+        "before_bits": 7583341,
+        "after_bits": 7583341,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "revision": {
+        "objects": 54,
+        "improved": 1,
+        "before_bits": 7703050,
+        "after_bits": 7703029,
+        "bits_removed": 21,
+        "unique_improved_values": 1
+      },
+      "page": {
+        "objects": 54,
+        "improved": 0,
+        "before_bits": 7736015,
+        "after_bits": 7736015,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "page-root": {
+        "objects": 54,
+        "improved": 0,
+        "before_bits": 7736015,
+        "after_bits": 7736015,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "word": {
+        "objects": 6734,
+        "improved": 6,
+        "before_bits": 552679,
+        "after_bits": 552450,
+        "bits_removed": 229,
+        "unique_improved_values": 6
+      },
+      "ip": {
+        "objects": 13,
+        "improved": 0,
+        "before_bits": 2047,
+        "after_bits": 2047,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "fragment": {
+        "objects": 359,
+        "improved": 0,
+        "before_bits": 79815,
+        "after_bits": 79815,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "restrictions": {
+        "objects": 1,
+        "improved": 0,
+        "before_bits": 317,
+        "after_bits": 317,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      }
+    },
+    "by_width": {
+      "9-32": {
+        "objects": 39226,
+        "improved": 8,
+        "before_bits": 4994403,
+        "after_bits": 4994124,
+        "bits_removed": 279,
+        "unique_improved_values": 8
+      },
+      "33-128": {
+        "objects": 10582,
+        "improved": 180,
+        "before_bits": 5421475,
+        "after_bits": 5418455,
+        "bits_removed": 3020,
+        "unique_improved_values": 120
+      },
+      "129-512": {
+        "objects": 3830,
+        "improved": 70,
+        "before_bits": 6541823,
+        "after_bits": 6540660,
+        "bits_removed": 1163,
+        "unique_improved_values": 53
+      },
+      "513-2048": {
+        "objects": 444,
+        "improved": 3,
+        "before_bits": 2864921,
+        "after_bits": 2864873,
+        "bits_removed": 48,
+        "unique_improved_values": 3
+      },
+      "1-8": {
+        "objects": 2094,
+        "improved": 0,
+        "before_bits": 112606,
+        "after_bits": 112606,
+        "bits_removed": 0,
+        "unique_improved_values": 0
+      },
+      "2049+": {
+        "objects": 238,
+        "improved": 1,
+        "before_bits": 37992266,
+        "after_bits": 37992245,
+        "bits_removed": 21,
+        "unique_improved_values": 1
+      }
+    },
+    "by_cohort": {
+      "historical": {
+        "objects": 44614,
+        "improved": 234,
+        "before_bits": 45024176,
+        "after_bits": 45020220,
+        "bits_removed": 3956,
+        "unique_improved_values": 162
+      },
+      "E0152": {
+        "objects": 11800,
+        "improved": 28,
+        "before_bits": 12903318,
+        "after_bits": 12902743,
+        "bits_removed": 575,
+        "unique_improved_values": 23
+      }
+    },
+    "unique_improved_values": 185
+  },
+  "refinement_rows": 262,
+  "parent_refinements": 258,
+  "unique_improved_values": 185,
+  "completed": 4,
+  "bits_removed": 4531,
+  "storage": {
+    "new_refinement_json_bytes": 397247,
+    "cumulative_inventory_json_bytes": 954101129,
+    "corpus_bytes": 1000000000,
+    "accounting": "Research JSON side information, not an archive. Includes object shards, factor-index shards, snapshots, and refinement overlays; excludes experiment reports and seed records."
+  },
+  "verification": "Hosted replay checked all persisted object hashes, parent synthesis and prior overlays. Independent publication verified the authentic corpus digest, each changed object byte hash, exact original and refined factor/cofactor products, indexed factor qualities and occurrence witnesses, bit lengths, unresolved partitions, parent child spans and radix-256 reconstruction, and independently recomputed width and cohort summary counts."
+}
