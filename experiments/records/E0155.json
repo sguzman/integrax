@@ -1,0 +1,731 @@
+{
+  "experiment": "E0155",
+  "status": "verified",
+  "corpus_sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+  "corpus_bytes": 1000000000,
+  "input_pages": [
+    {
+      "experiment": "E0149",
+      "offset": 200167391,
+      "width": 33693,
+      "sha256": "56eef39a7ae11589a5388b11a7d83526a61f0938513b1fa64008d6544b1371ea",
+      "root_id": "enwik9:200167391:0",
+      "root_factor_count": 4,
+      "root_factor_exponent_sum": 4,
+      "root_factors": [
+        {
+          "p": "2",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "7",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "9d",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "2e79",
+          "e": 1,
+          "quality": "prime64"
+        }
+      ],
+      "residual_bytes": 33690,
+      "residual_bits": 269518,
+      "root_record_bytes": 33742
+    },
+    {
+      "experiment": "E0152",
+      "offset": 204075045,
+      "width": 74215,
+      "sha256": "df9d8c59e2bdaef98f4411539cbc1d8d4e46c23e9a26f9c20579f1f3ab7b606a",
+      "root_id": "enwik9:204075045:0",
+      "root_factor_count": 6,
+      "root_factor_exponent_sum": 6,
+      "root_factors": [
+        {
+          "p": "2",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "3",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "5",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "7",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "25",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "167",
+          "e": 1,
+          "quality": "prime64"
+        }
+      ],
+      "residual_bytes": 74213,
+      "residual_bits": 593697,
+      "root_record_bytes": 74281
+    },
+    {
+      "experiment": "E0149",
+      "offset": 600379770,
+      "width": 31531,
+      "sha256": "623cc77be44f80bf3e565475001e161f968e186e23a7ccd63d31a0b6ab03da28",
+      "root_id": "enwik9:600379770:0",
+      "root_factor_count": 1,
+      "root_factor_exponent_sum": 1,
+      "root_factors": [
+        {
+          "p": "2",
+          "e": 1,
+          "quality": "prime64"
+        }
+      ],
+      "residual_bytes": 31531,
+      "residual_bits": 252245,
+      "root_record_bytes": 31559
+    },
+    {
+      "experiment": "E0152",
+      "offset": 600718181,
+      "width": 71672,
+      "sha256": "68d982b17b19504df61048cd521c468743c6ff61b37b75704a218c8d5df7907b",
+      "root_id": "enwik9:600718181:0",
+      "root_factor_count": 2,
+      "root_factor_exponent_sum": 2,
+      "root_factors": [
+        {
+          "p": "2",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "3d",
+          "e": 1,
+          "quality": "prime64"
+        }
+      ],
+      "residual_bytes": 71671,
+      "residual_bits": 573367,
+      "root_record_bytes": 71707
+    },
+    {
+      "experiment": "E0149",
+      "offset": 906213446,
+      "width": 34474,
+      "sha256": "c230b41f14546ee1af5ea6026cace6179b4981e7e28c20fa394692587fbd3246",
+      "root_id": "enwik9:906213446:0",
+      "root_factor_count": 3,
+      "root_factor_exponent_sum": 4,
+      "root_factors": [
+        {
+          "p": "2",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "3",
+          "e": 2,
+          "quality": "prime64"
+        },
+        {
+          "p": "47",
+          "e": 1,
+          "quality": "prime64"
+        }
+      ],
+      "residual_bytes": 34473,
+      "residual_bits": 275780,
+      "root_record_bytes": 34517
+    },
+    {
+      "experiment": "E0152",
+      "offset": 934554598,
+      "width": 67877,
+      "sha256": "9b8d0953b4edd67b564ce6e6930d1e855ccb5064a17cf7a0777f51a32a889735",
+      "root_id": "enwik9:934554598:0",
+      "root_factor_count": 4,
+      "root_factor_exponent_sum": 4,
+      "root_factors": [
+        {
+          "p": "2",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "5",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "d",
+          "e": 1,
+          "quality": "prime64"
+        },
+        {
+          "p": "e9b",
+          "e": 1,
+          "quality": "prime64"
+        }
+      ],
+      "residual_bytes": 67875,
+      "residual_bits": 542996,
+      "root_record_bytes": 67927
+    }
+  ],
+  "subset_count": 64,
+  "all_subset_costs": [
+    {
+      "mask": 0,
+      "selected": 0,
+      "dictBytes": 0,
+      "recordBytes": 0,
+      "rawBytes": 1000000000,
+      "archiveBytes": 1000000024
+    },
+    {
+      "mask": 4,
+      "selected": 1,
+      "dictBytes": 5,
+      "recordBytes": 31559,
+      "rawBytes": 999968469,
+      "archiveBytes": 1000000057
+    },
+    {
+      "mask": 8,
+      "selected": 1,
+      "dictBytes": 10,
+      "recordBytes": 71707,
+      "rawBytes": 999928328,
+      "archiveBytes": 1000000069
+    },
+    {
+      "mask": 16,
+      "selected": 1,
+      "dictBytes": 15,
+      "recordBytes": 34517,
+      "rawBytes": 999965526,
+      "archiveBytes": 1000000082
+    },
+    {
+      "mask": 1,
+      "selected": 1,
+      "dictBytes": 21,
+      "recordBytes": 33742,
+      "rawBytes": 999966307,
+      "archiveBytes": 1000000094
+    },
+    {
+      "mask": 32,
+      "selected": 1,
+      "dictBytes": 21,
+      "recordBytes": 67927,
+      "rawBytes": 999932123,
+      "archiveBytes": 1000000095
+    },
+    {
+      "mask": 12,
+      "selected": 2,
+      "dictBytes": 10,
+      "recordBytes": 103266,
+      "rawBytes": 999896797,
+      "archiveBytes": 1000000097
+    },
+    {
+      "mask": 20,
+      "selected": 2,
+      "dictBytes": 15,
+      "recordBytes": 66076,
+      "rawBytes": 999933995,
+      "archiveBytes": 1000000110
+    },
+    {
+      "mask": 2,
+      "selected": 1,
+      "dictBytes": 31,
+      "recordBytes": 74281,
+      "rawBytes": 999925785,
+      "archiveBytes": 1000000121
+    },
+    {
+      "mask": 5,
+      "selected": 2,
+      "dictBytes": 21,
+      "recordBytes": 65301,
+      "rawBytes": 999934776,
+      "archiveBytes": 1000000122
+    },
+    {
+      "mask": 24,
+      "selected": 2,
+      "dictBytes": 20,
+      "recordBytes": 106224,
+      "rawBytes": 999893854,
+      "archiveBytes": 1000000122
+    },
+    {
+      "mask": 36,
+      "selected": 2,
+      "dictBytes": 21,
+      "recordBytes": 99486,
+      "rawBytes": 999900592,
+      "archiveBytes": 1000000123
+    },
+    {
+      "mask": 9,
+      "selected": 2,
+      "dictBytes": 26,
+      "recordBytes": 105449,
+      "rawBytes": 999894635,
+      "archiveBytes": 1000000134
+    },
+    {
+      "mask": 40,
+      "selected": 2,
+      "dictBytes": 26,
+      "recordBytes": 139634,
+      "rawBytes": 999860451,
+      "archiveBytes": 1000000135
+    },
+    {
+      "mask": 17,
+      "selected": 2,
+      "dictBytes": 31,
+      "recordBytes": 68259,
+      "rawBytes": 999931833,
+      "archiveBytes": 1000000147
+    },
+    {
+      "mask": 48,
+      "selected": 2,
+      "dictBytes": 31,
+      "recordBytes": 102444,
+      "rawBytes": 999897649,
+      "archiveBytes": 1000000148
+    },
+    {
+      "mask": 6,
+      "selected": 2,
+      "dictBytes": 31,
+      "recordBytes": 105840,
+      "rawBytes": 999894254,
+      "archiveBytes": 1000000149
+    },
+    {
+      "mask": 28,
+      "selected": 3,
+      "dictBytes": 20,
+      "recordBytes": 137783,
+      "rawBytes": 999862323,
+      "archiveBytes": 1000000150
+    },
+    {
+      "mask": 33,
+      "selected": 2,
+      "dictBytes": 37,
+      "recordBytes": 101669,
+      "rawBytes": 999898430,
+      "archiveBytes": 1000000160
+    },
+    {
+      "mask": 10,
+      "selected": 2,
+      "dictBytes": 36,
+      "recordBytes": 145988,
+      "rawBytes": 999854113,
+      "archiveBytes": 1000000161
+    },
+    {
+      "mask": 13,
+      "selected": 3,
+      "dictBytes": 26,
+      "recordBytes": 137008,
+      "rawBytes": 999863104,
+      "archiveBytes": 1000000162
+    },
+    {
+      "mask": 44,
+      "selected": 3,
+      "dictBytes": 26,
+      "recordBytes": 171193,
+      "rawBytes": 999828920,
+      "archiveBytes": 1000000163
+    },
+    {
+      "mask": 18,
+      "selected": 2,
+      "dictBytes": 36,
+      "recordBytes": 108798,
+      "rawBytes": 999891311,
+      "archiveBytes": 1000000169
+    },
+    {
+      "mask": 21,
+      "selected": 3,
+      "dictBytes": 31,
+      "recordBytes": 99818,
+      "rawBytes": 999900302,
+      "archiveBytes": 1000000175
+    },
+    {
+      "mask": 52,
+      "selected": 3,
+      "dictBytes": 31,
+      "recordBytes": 134003,
+      "rawBytes": 999866118,
+      "archiveBytes": 1000000176
+    },
+    {
+      "mask": 3,
+      "selected": 2,
+      "dictBytes": 42,
+      "recordBytes": 108023,
+      "rawBytes": 999892092,
+      "archiveBytes": 1000000181
+    },
+    {
+      "mask": 34,
+      "selected": 2,
+      "dictBytes": 42,
+      "recordBytes": 142208,
+      "rawBytes": 999857908,
+      "archiveBytes": 1000000182
+    },
+    {
+      "mask": 25,
+      "selected": 3,
+      "dictBytes": 36,
+      "recordBytes": 139966,
+      "rawBytes": 999860161,
+      "archiveBytes": 1000000187
+    },
+    {
+      "mask": 37,
+      "selected": 3,
+      "dictBytes": 37,
+      "recordBytes": 133228,
+      "rawBytes": 999866899,
+      "archiveBytes": 1000000188
+    },
+    {
+      "mask": 56,
+      "selected": 3,
+      "dictBytes": 36,
+      "recordBytes": 174151,
+      "rawBytes": 999825977,
+      "archiveBytes": 1000000188
+    },
+    {
+      "mask": 14,
+      "selected": 3,
+      "dictBytes": 36,
+      "recordBytes": 177547,
+      "rawBytes": 999822582,
+      "archiveBytes": 1000000189
+    },
+    {
+      "mask": 22,
+      "selected": 3,
+      "dictBytes": 36,
+      "recordBytes": 140357,
+      "rawBytes": 999859780,
+      "archiveBytes": 1000000197
+    },
+    {
+      "mask": 41,
+      "selected": 3,
+      "dictBytes": 42,
+      "recordBytes": 173376,
+      "rawBytes": 999826758,
+      "archiveBytes": 1000000200
+    },
+    {
+      "mask": 7,
+      "selected": 3,
+      "dictBytes": 42,
+      "recordBytes": 139582,
+      "rawBytes": 999860561,
+      "archiveBytes": 1000000209
+    },
+    {
+      "mask": 26,
+      "selected": 3,
+      "dictBytes": 41,
+      "recordBytes": 180505,
+      "rawBytes": 999819639,
+      "archiveBytes": 1000000209
+    },
+    {
+      "mask": 38,
+      "selected": 3,
+      "dictBytes": 42,
+      "recordBytes": 173767,
+      "rawBytes": 999826377,
+      "archiveBytes": 1000000210
+    },
+    {
+      "mask": 49,
+      "selected": 3,
+      "dictBytes": 47,
+      "recordBytes": 136186,
+      "rawBytes": 999863956,
+      "archiveBytes": 1000000213
+    },
+    {
+      "mask": 29,
+      "selected": 4,
+      "dictBytes": 36,
+      "recordBytes": 171525,
+      "rawBytes": 999828630,
+      "archiveBytes": 1000000215
+    },
+    {
+      "mask": 60,
+      "selected": 4,
+      "dictBytes": 36,
+      "recordBytes": 205710,
+      "rawBytes": 999794446,
+      "archiveBytes": 1000000216
+    },
+    {
+      "mask": 11,
+      "selected": 3,
+      "dictBytes": 47,
+      "recordBytes": 179730,
+      "rawBytes": 999820420,
+      "archiveBytes": 1000000221
+    },
+    {
+      "mask": 42,
+      "selected": 3,
+      "dictBytes": 47,
+      "recordBytes": 213915,
+      "rawBytes": 999786236,
+      "archiveBytes": 1000000222
+    },
+    {
+      "mask": 45,
+      "selected": 4,
+      "dictBytes": 42,
+      "recordBytes": 204935,
+      "rawBytes": 999795227,
+      "archiveBytes": 1000000228
+    },
+    {
+      "mask": 19,
+      "selected": 3,
+      "dictBytes": 47,
+      "recordBytes": 142540,
+      "rawBytes": 999857618,
+      "archiveBytes": 1000000229
+    },
+    {
+      "mask": 50,
+      "selected": 3,
+      "dictBytes": 47,
+      "recordBytes": 176725,
+      "rawBytes": 999823434,
+      "archiveBytes": 1000000230
+    },
+    {
+      "mask": 30,
+      "selected": 4,
+      "dictBytes": 41,
+      "recordBytes": 212064,
+      "rawBytes": 999788108,
+      "archiveBytes": 1000000237
+    },
+    {
+      "mask": 53,
+      "selected": 4,
+      "dictBytes": 47,
+      "recordBytes": 167745,
+      "rawBytes": 999832425,
+      "archiveBytes": 1000000241
+    },
+    {
+      "mask": 35,
+      "selected": 3,
+      "dictBytes": 53,
+      "recordBytes": 175950,
+      "rawBytes": 999824215,
+      "archiveBytes": 1000000242
+    },
+    {
+      "mask": 15,
+      "selected": 4,
+      "dictBytes": 47,
+      "recordBytes": 211289,
+      "rawBytes": 999788889,
+      "archiveBytes": 1000000249
+    },
+    {
+      "mask": 46,
+      "selected": 4,
+      "dictBytes": 47,
+      "recordBytes": 245474,
+      "rawBytes": 999754705,
+      "archiveBytes": 1000000250
+    },
+    {
+      "mask": 57,
+      "selected": 4,
+      "dictBytes": 52,
+      "recordBytes": 207893,
+      "rawBytes": 999792284,
+      "archiveBytes": 1000000253
+    },
+    {
+      "mask": 23,
+      "selected": 4,
+      "dictBytes": 47,
+      "recordBytes": 174099,
+      "rawBytes": 999826087,
+      "archiveBytes": 1000000257
+    },
+    {
+      "mask": 54,
+      "selected": 4,
+      "dictBytes": 47,
+      "recordBytes": 208284,
+      "rawBytes": 999791903,
+      "archiveBytes": 1000000258
+    },
+    {
+      "mask": 27,
+      "selected": 4,
+      "dictBytes": 52,
+      "recordBytes": 214247,
+      "rawBytes": 999785946,
+      "archiveBytes": 1000000269
+    },
+    {
+      "mask": 39,
+      "selected": 4,
+      "dictBytes": 53,
+      "recordBytes": 207509,
+      "rawBytes": 999792684,
+      "archiveBytes": 1000000270
+    },
+    {
+      "mask": 58,
+      "selected": 4,
+      "dictBytes": 52,
+      "recordBytes": 248432,
+      "rawBytes": 999751762,
+      "archiveBytes": 1000000270
+    },
+    {
+      "mask": 61,
+      "selected": 5,
+      "dictBytes": 52,
+      "recordBytes": 239452,
+      "rawBytes": 999760753,
+      "archiveBytes": 1000000281
+    },
+    {
+      "mask": 43,
+      "selected": 4,
+      "dictBytes": 58,
+      "recordBytes": 247657,
+      "rawBytes": 999752543,
+      "archiveBytes": 1000000282
+    },
+    {
+      "mask": 51,
+      "selected": 4,
+      "dictBytes": 58,
+      "recordBytes": 210467,
+      "rawBytes": 999789741,
+      "archiveBytes": 1000000290
+    },
+    {
+      "mask": 31,
+      "selected": 5,
+      "dictBytes": 52,
+      "recordBytes": 245806,
+      "rawBytes": 999754415,
+      "archiveBytes": 1000000297
+    },
+    {
+      "mask": 62,
+      "selected": 5,
+      "dictBytes": 52,
+      "recordBytes": 279991,
+      "rawBytes": 999720231,
+      "archiveBytes": 1000000298
+    },
+    {
+      "mask": 47,
+      "selected": 5,
+      "dictBytes": 58,
+      "recordBytes": 279216,
+      "rawBytes": 999721012,
+      "archiveBytes": 1000000310
+    },
+    {
+      "mask": 55,
+      "selected": 5,
+      "dictBytes": 58,
+      "recordBytes": 242026,
+      "rawBytes": 999758210,
+      "archiveBytes": 1000000318
+    },
+    {
+      "mask": 59,
+      "selected": 5,
+      "dictBytes": 63,
+      "recordBytes": 282174,
+      "rawBytes": 999718069,
+      "archiveBytes": 1000000330
+    },
+    {
+      "mask": 63,
+      "selected": 6,
+      "dictBytes": 63,
+      "recordBytes": 313733,
+      "rawBytes": 999686538,
+      "archiveBytes": 1000000358
+    }
+  ],
+  "selected_pages": [],
+  "dictionary_factor_count": 0,
+  "dictionary_factors": [],
+  "factor_references": 0,
+  "archive_bytes": 1000000024,
+  "archive_sha256": "b82983607103a54844b6316b35755f624e09cc0b6b00fe4a2a9b8b90c91b2d5e",
+  "raw_complement_bytes": 1000000000,
+  "root_records_and_dictionary_bytes": 24,
+  "raw_input_bytes": 1000000000,
+  "net_bytes_saved": -24,
+  "net_percent_saved": -0.0000024,
+  "decoder": "experiments/xml/decode-e0155.mjs",
+  "decoder_source_bytes": 2553,
+  "round_trip": "standalone decoder consumed only the archive; cmp matched every byte and decoded SHA-256 matched the input",
+  "subset_cost_model": "exhaustively scored all 64 combinations, charging exact raw complement, unique prime dictionary, IDs, exponents, residual magnitudes, span headers, and archive header",
+  "archive_upload": false,
+  "command": "nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/factorized-root-archive-e0155.mjs data/enwik9 /tmp/E0155.ix /tmp/E0155.restored",
+  "nix_version": "nix (Nix) 2.35.6",
+  "node_version": "v24.22.3",
+  "revision": "337b2c8316701f551f2af8f6f8270384919d52c5",
+  "run_id": 46180215779,
+  "wall_seconds": 8.551795823,
+  "peak_rss_kib": 1155380,
+  "interpretation": "A negative net_bytes_saved means the factorized XML page-root representation did not compress this corpus under the explicit format and selected sample. Decoder source and runtime are reported separately; no contest-total claim."
+}
