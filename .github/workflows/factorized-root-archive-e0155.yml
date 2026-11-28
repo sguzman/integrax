@@ -62,5 +62,5 @@ jobs:
           git commit -m 'Publish verified E0155 factorized root archive result'
           git push origin HEAD:main
           git fetch origin main
-          git show origin/main:experiments/records/E0155.json | jq -e '.status == "verified" and .round_trip | contains("byte-for-byte")'
+          git show origin/main:experiments/records/E0155.json | jq -e '.status == "verified" and (.round_trip | contains("cmp matched every byte"))'
           gh workflow run factor-inventory-e0156.yml --ref main
