@@ -11,7 +11,7 @@ jobs:
   compare:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,7 +23,17 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p data
-          nix develop --no-update-lock-file --command node --max-old-space-size=3072 experiments/xml/index-algorithm-e0154.mjs > data/E0154.jsonl
+          /usr/bin/time -v -o data/E0154.time timeout --kill-after=10s 5100s nix develop --no-update-lock-file --command node --max-old-space-size=3072 experiments/xml/index-algorithm-e0154.mjs > data/E0154.jsonl
+          echo E0154_COMPLETE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: E0154-comparison-jsonl
+          path: |
+            data/E0154.jsonl
+            data/E0154.time
+            data/E0154.nix-version
+          retention-days: 90
           node --input-type=module -e 'import{readFileSync,writeFileSync,mkdirSync}from"node:fs";const r=JSON.parse(readFileSync("data/E0154.jsonl","utf8"));if(r.event!=="E0154_INDEX_ALGORITHM_COMPARISON"||r.equivalent_factorizations!==r.sample_size)throw Error("comparison incomplete");mkdirSync("experiments/records",{recursive:true});writeFileSync("experiments/records/E0154.json",JSON.stringify({...r,experiment:"E0154",command:"nix develop --no-update-lock-file --command node --max-old-space-size=3072 experiments/xml/index-algorithm-e0154.mjs",verification:"All deterministic stratified sample residuals produced identical exact factors and remaining cofactors using balanced product-tree GCD and direct flat factor scans."},null,2)+"\n")'
       - name: Commit results and verify remote readback
         env:
