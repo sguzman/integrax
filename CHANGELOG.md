@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-03 — E0157 resilient acquisition
-The gated E0157 measurement and retry workflows now retry transient corpus transfers and resume mirror-specific partial ZIP downloads. Local `wrkflw validate` passes; E0157 remains gated on exact E0156 publication.
+The gated E0157 workflows now retry transient corpus transfers, resume mirror-specific partial ZIPs, and correctly run the retry job on manual dispatch. Node syntax and local `wrkflw validate` pass; E0157 remains gated on exact E0156 publication.
 
 ## 2026-12-03 — E0156 page batching
 Reworked timed-out E0156 into three deterministic single-page matrix jobs, each using the same verified pre-E0156 inventory while retaining bottom-up discoveries within a page. Added a streaming artifact merger and changed publication to process page JSONL separately to bound peak memory. Automatic retries reuse completed page artifacts and recompute only missing pages. Local `wrkflw validate`, Node syntax checks, a synthetic three-artifact merge, Rust tests/build, and dashboard check pass. Hosted acceptance and exact publication are pending; E0157 remains gated.
