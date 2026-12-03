@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — E0156 page batching
+Reworked timed-out E0156 into three deterministic single-page matrix jobs, each using the same verified pre-E0156 inventory while retaining bottom-up discoveries within a page. Added a streaming artifact merger and changed publication to process page JSONL separately to bound peak memory. Automatic retries reuse completed page artifacts and recompute only missing pages. Local `wrkflw validate`, Node syntax checks, a synthetic three-artifact merge, Rust tests/build, and dashboard check pass. Hosted acceptance and exact publication are pending; E0157 remains gated.
+
 ## 2026-12-03 — Local CI and E0156 timeout diagnosis
 Nix resolved `wrkflw 0.8.0`; local `cargo test --locked`, `cargo build --release --locked`, and the dashboard check completed. An extra `cargo fmt --check` failed on existing formatting (not a hosted-CI gate). Parsed E0156 retry run 46196354635's 48.5 MB artifact: one 134,900 B page emitted 59,588 rows; the next 151,684 B page emitted 67,972 rows before the 14,400 s timeout; third page not started. Peak RSS 1,842,800 KiB. No publisher verification; telemetry preserved at [E0156 retry record](experiments/records/E0156-retry-46196354635.md). Resumable batching required before E0157. Targeted literature scan and LPPIE collision analysis: [research note](research/LITERATURE-2026-12-03.md).
 

@@ -5,6 +5,7 @@ on:
     types: [completed]
     branches: [main]
 permissions:
+  actions: read
   contents: read
 concurrency:
   group: c20-factor-inventory
@@ -13,18 +14,47 @@ jobs:
   retry:
     if: github.event.workflow_run.conclusion == 'failure'
     runs-on: ubuntu-latest
-    timeout-minutes: 260
+    name: retry-page-${{ matrix.page_start }}
+    strategy:
+      fail-fast: false
+      matrix:
+        page_start: [200000000, 600000000, 900000000]
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/download-artifact@v4
+        id: prior_page
+        continue-on-error: true
+        with:
+          name: E0156-measurement-${{ matrix.page_start }}
+          path: data/E0156-previous
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ github.event.workflow_run.id }}
+      - name: Reuse a complete page result when available
+        id: reuse_page
+        run: |
+          set -euo pipefail
+          mkdir -p data
+          echo 'reused=false' >> "$GITHUB_OUTPUT"
+          if [ -f data/E0156-previous/E0156.COMPLETE ]; then
+            cp data/E0156-previous/E0156.jsonl data/E0156.jsonl
+            cp data/E0156-previous/E0156.time data/E0156.time
+            cp data/E0156-previous/E0156.nix-version data/E0156.nix-version
+            cp data/E0156-previous/E0156.node-version data/E0156.node-version
+            cp data/E0156-previous/E0156.COMPLETE data/E0156.COMPLETE
+            echo 'reused=true' >> "$GITHUB_OUTPUT"
+          fi
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
       - name: Restore verified corpus cache
+        if: steps.reuse_page.outputs.reused != 'true'
         uses: actions/cache@v4
         with:
           path: data/enwik9
           key: enwik9-sha256-159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc
       - name: Acquire and verify authentic corpus
+        if: steps.reuse_page.outputs.reused != 'true'
         run: |
           set -euo pipefail
           mkdir -p data
@@ -33,7 +63,7 @@ jobs:
             for host in mattmahoney.net www.mattmahoney.net; do
               zip="data/enwik9.${host}.zip.tmp"
               raw="data/enwik9.${host}.raw.tmp"
-              if curl --proto '=https' --proto-redir '=https' --location --fail --http1.1 --connect-timeout 30 --max-time 180 --output "$zip" "https://$host/dc/enwik9.zip" &&
+              if curl --proto '=https' --proto-redir '=https' --location --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 10 --continue-at - --connect-timeout 30 --max-time 180 --output "$zip" "https://$host/dc/enwik9.zip" &&
                  [ "$(wc -c < "$zip")" -eq 322592222 ] &&
                  unzip -tq "$zip" &&
                  unzip -p "$zip" enwik9 > "$raw" &&
@@ -49,25 +79,29 @@ jobs:
           printf '%s  %s\n' "$expected" data/enwik9 | sha256sum -c -
           sh datasets/acquire.sh enwik9
       - name: Record pinned runtime versions
+        if: steps.reuse_page.outputs.reused != 'true'
         run: |
           nix --version | tee data/E0156.nix-version
           nix develop --no-update-lock-file --command node --version | tee data/E0156.node-version
       - name: Retry 128–160 KiB page inventory measurement with extended command budget
+        if: steps.reuse_page.outputs.reused != 'true'
         env:
           IX_C20_EXPERIMENT: E0156
           IX_C20_PAGE_MIN: 131072
           IX_C20_PAGE_MAX: 163840
+          IX_C20_PAGE_STARTS: '[${{ matrix.page_start }}]'
         run: |
           set -euo pipefail
-          /usr/bin/time -v -o data/E0156.time timeout --kill-after=10s 14400s nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/factor-inventory-e0152.mjs data/enwik9 > data/E0156.jsonl
-          echo E0156_COMPLETE
+          /usr/bin/time -v -o data/E0156.time timeout --kill-after=10s 19200s nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/factor-inventory-e0152.mjs data/enwik9 > data/E0156.jsonl
+          touch data/E0156.COMPLETE
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: E0156-measurement-jsonl
+          name: E0156-measurement-${{ matrix.page_start }}
           path: |
             data/E0156.jsonl
             data/E0156.time
             data/E0156.nix-version
             data/E0156.node-version
+            data/E0156.COMPLETE
           retention-days: 90

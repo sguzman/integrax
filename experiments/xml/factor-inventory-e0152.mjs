@@ -7,7 +7,7 @@ const EXPERIMENT=process.env.IX_C20_EXPERIMENT??'E0152';
 const FROZEN_MODE=process.env.IX_C20_FROZEN_MODE??'nested';
 const PAGE_MIN=Number(process.env.IX_C20_PAGE_MIN??65536),PAGE_MAX=Number(process.env.IX_C20_PAGE_MAX??81920);
 const PAGE_STARTS=JSON.parse(process.env.IX_C20_PAGE_STARTS??'[200000000,600000000,900000000]');
-assert(['E0152','E0156','E0160'].includes(EXPERIMENT));assert(Number.isSafeInteger(PAGE_MIN)&&Number.isSafeInteger(PAGE_MAX)&&PAGE_MIN>0&&PAGE_MAX>=PAGE_MIN);assert(Array.isArray(PAGE_STARTS)&&PAGE_STARTS.length===3);
+assert(['E0152','E0156','E0160'].includes(EXPERIMENT));assert(Number.isSafeInteger(PAGE_MIN)&&Number.isSafeInteger(PAGE_MAX)&&PAGE_MIN>0&&PAGE_MAX>=PAGE_MIN);assert(Array.isArray(PAGE_STARTS)&&PAGE_STARTS.length>=1&&PAGE_STARTS.length<=3);
 assert(['nested','fused'].includes(FROZEN_MODE));
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const B=(...parts)=>Buffer.concat(parts);

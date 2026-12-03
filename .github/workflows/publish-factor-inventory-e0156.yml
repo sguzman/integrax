@@ -44,7 +44,7 @@ jobs:
             for host in mattmahoney.net www.mattmahoney.net; do
               zip="data/enwik9.${host}.zip.tmp"
               raw="data/enwik9.${host}.raw.tmp"
-              if curl --proto '=https' --proto-redir '=https' --location --fail --http1.1 --connect-timeout 30 --max-time 180 --output "$zip" "https://$host/dc/enwik9.zip" &&
+              if curl --proto '=https' --proto-redir '=https' --location --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 10 --continue-at - --connect-timeout 30 --max-time 180 --output "$zip" "https://$host/dc/enwik9.zip" &&
                  [ "$(wc -c < "$zip")" -eq 322592222 ] &&
                  unzip -tq "$zip" &&
                  unzip -p "$zip" enwik9 > "$raw" &&
@@ -61,10 +61,12 @@ jobs:
           sh datasets/acquire.sh enwik9
       - uses: actions/download-artifact@v4
         with:
-          name: E0156-measurement-jsonl
-          path: data
+          pattern: E0156-measurement-*
+          path: data/E0156-pages
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ github.event.workflow_run.id || inputs.measurement_run_id }}
+      - name: Merge independent E0156 page batches
+        run: nix develop --no-update-lock-file --command node experiments/xml/merge-factor-inventory-e0156.mjs data/E0156-pages data/E0156-pages/summary.json
       - name: Materialize and verify E0156 rows and cumulative index
         env:
           E0156_RUN_ID: ${{ github.event.workflow_run.id || inputs.measurement_run_id }}
@@ -72,7 +74,7 @@ jobs:
           IX_C20_EXPERIMENT: E0156
           IX_C20_PAGE_MIN: 131072
           IX_C20_PAGE_MAX: 163840
-          E0156_TIMEOUT_SECONDS: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.name == 'E0156 extended timeout retry after failed measurement' && '14400' || '10800' }}
+          E0156_TIMEOUT_SECONDS: '19200'
         run: nix develop --no-update-lock-file --command node experiments/xml/publish-factor-inventory-e0156.mjs
       - name: Commit results and verify remote readback
         env:
