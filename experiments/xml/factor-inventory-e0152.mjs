@@ -348,13 +348,14 @@ for(const [stage,count] of [['E0104',3286],['E0105',4145],['E0106',4146],['E0107
 }
 const pages=[];
 for(const start of PAGE_STARTS){
- let at=full.indexOf('<page>',start),chosen=null;
- for(let i=0;i<16384&&at>=0;i++){
+ let at=full.indexOf('<page>',start),chosen=null,scannedPages=0;
+ while(at>=0){
+  scannedPages++;
   const end=full.indexOf('</page>',at)+7;assert(end>at);
   const w=end-at;
   if(w>=PAGE_MIN&&w<=PAGE_MAX&&!oldOffsets.has(at)){chosen={at,end};break}
   at=full.indexOf('<page>',end);
  }
-  assert(chosen,'bounded page selection');console.error(JSON.stringify({event:`${EXPERIMENT}_PAGE_START`,page_offset:chosen.at,page_width:chosen.end-chosen.at}));rebuildSnapshot();const result=inventoryPage(full.subarray(chosen.at,chosen.end),chosen.at);pages.push(result);console.error(JSON.stringify({event:`${EXPERIMENT}_PAGE_DONE`,page_offset:result.offset,page_width:result.width,nodes:result.stats.nodes,full_inventory_hits:result.stats.full_inventory_hits}));console.log(JSON.stringify({event:'FACTOR_PAGE',...result}));
+  assert(chosen,'no eligible held-out page remains after target');console.error(JSON.stringify({event:`${EXPERIMENT}_PAGE_START`,page_offset:chosen.at,page_width:chosen.end-chosen.at,scanned_pages:scannedPages}));rebuildSnapshot();const result=inventoryPage(full.subarray(chosen.at,chosen.end),chosen.at);pages.push(result);console.error(JSON.stringify({event:`${EXPERIMENT}_PAGE_DONE`,page_offset:result.offset,page_width:result.width,nodes:result.stats.nodes,full_inventory_hits:result.stats.full_inventory_hits}));console.log(JSON.stringify({event:'FACTOR_PAGE',...result}));
 }
 console.log(JSON.stringify({event:`${EXPERIMENT}_FACTOR_INVENTORY_SUMMARY`,pages:pages.map(p=>({offset:p.offset,width:p.width,root_id:p.root_id})),distinct_factors:inv.size,nodes:pages.reduce((n,p)=>n+p.stats.nodes,0),candidate_algorithm:'flat-scan',frozen_control_mode:FROZEN_MODE,fused_control_metrics:FROZEN_MODE==='fused'?fusedControlMetrics:null,target_page_width_bytes:[PAGE_MIN,PAGE_MAX],seeded_sources:['E0095','E0096','E0099','E0103','E0104','E0105','E0106','E0107','E0108','E0109','E0110','E0111','E0112','E0113','E0114','E0115','E0116','E0117','E0119','E0120','E0121','E0122','E0123','E0126','E0128','E0129','E0131','E0132','E0133','E0134','E0135','E0137','E0140','E0144','E0145','E0149',...(EXPERIMENT==='E0156'?['E0152']:[]),...(EXPERIMENT==='E0160'?['E0152','E0156']:[])]}));
