@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — E0160/E0164 resilient acquisition
+The later gated E0160 measurement, retry, publication and E0164 comparison workflows now retry transient corpus transfers and resume mirror-specific partial ZIPs. All four workflow files pass local `wrkflw validate`.
+
 ## 2026-12-03 — E0159 automated chain gate
 Fixed the E0159 readback predicate to match the exact round-trip wording emitted by its record, which otherwise would have blocked E0164 dispatch. Added resumable enwik9 acquisition. Workflow, Node syntax, and representative `jq` predicate checks pass.
 

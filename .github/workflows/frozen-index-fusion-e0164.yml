@@ -30,7 +30,7 @@ jobs:
             for host in mattmahoney.net www.mattmahoney.net; do
               zip="data/enwik9.${host}.zip.tmp"
               raw="data/enwik9.${host}.raw.tmp"
-              if curl --proto '=https' --proto-redir '=https' --location --fail --http1.1 --connect-timeout 30 --max-time 180 --output "$zip" "https://$host/dc/enwik9.zip" &&
+              if curl --proto '=https' --proto-redir '=https' --location --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 10 --continue-at - --connect-timeout 30 --max-time 180 --output "$zip" "https://$host/dc/enwik9.zip" &&
                  [ "$(wc -c < "$zip")" -eq 322592222 ] && unzip -tq "$zip" &&
                  unzip -p "$zip" enwik9 > "$raw" && [ "$(wc -c < "$raw")" -eq 1000000000 ] &&
                  printf '%s  %s\n' "$expected" "$raw" | sha256sum -c -; then mv "$raw" data/enwik9; rm -f "$zip"; break; fi
