@@ -96,6 +96,8 @@ writeFileSync(REF_PATH,JSON.stringify({batch:ID,rows:refinements},null,2)+'\n');
 manifest.refinements.push({id:ID,path:REF_PATH,rows:refinements.length,record:RECORD});
 writeFileSync('inventory/manifest.json',JSON.stringify(manifest,null,2)+'\n');
 const time=readFileSync('data/E0157.time','utf8'),elapsed=/Elapsed \(wall clock\) time .*?: (.+)/.exec(time)?.[1]??'';
+const command=/Command being timed: "(.+)"/.exec(time)?.[1];
+assert(command?.includes('inventory-scale-closure.mjs data/enwik9'),'missing exact hosted command in timing artifact');
 const wallSeconds=elapsed?elapsed.split(':').reduce((a,x)=>a*60+Number(x),0):null;
 const peakRssKiB=Number(/Maximum resident set size \(kbytes\): (\d+)/.exec(time)?.[1]??0)||null;
 const artifactPaths=[...manifest.batches.flatMap(b=>[...b.shards.map(s=>s.path),b.snapshots].filter(Boolean)),...manifest.index.shards.map(s=>s.path),...manifest.refinements.map(x=>x.path)];
@@ -103,7 +105,7 @@ const researchBytes=[...new Set(artifactPaths)].reduce((n,p)=>n+statSync(p).size
 const record={
  experiment:ID,revision:process.env.E0157_HEAD_SHA??null,run_id:Number(process.env.E0157_RUN_ID??0)||null,
  corpus_sha256:corpusHash,indexed_objects:manifest.indexed_nodes,known_factors:manifest.index.distinct_factors,
- command:'timeout --kill-after=10s 1500s nix develop --no-update-lock-file --command node --max-old-space-size=3072 experiments/xml/inventory-scale-closure.mjs data/enwik9',
+ command,
  nix_version:readFileSync('data/E0157.nix-version','utf8').trim(),node_version:readFileSync('data/E0157.node-version','utf8').trim(),
  wall_seconds:wallSeconds,peak_rss_kib:peakRssKiB,summary,refinement_rows:refinements.length,
  parent_refinements:parents,unique_improved_values:unique.size,completed,bits_removed:bitsRemoved,
