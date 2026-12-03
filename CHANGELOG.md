@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — E0159 automated chain gate
+Fixed the E0159 readback predicate to match the exact round-trip wording emitted by its record, which otherwise would have blocked E0164 dispatch. Added resumable enwik9 acquisition. Workflow, Node syntax, and representative `jq` predicate checks pass.
+
 ## 2026-12-03 — E0157 resilient acquisition
 The gated E0157 workflows now retry transient corpus transfers, resume mirror-specific partial ZIPs, and correctly run the retry job on manual dispatch. Its publisher records the exact command from `/usr/bin/time` output instead of a stale hardcoded command. Node syntax and local `wrkflw validate` pass; E0157 remains gated on exact E0156 publication.
 
