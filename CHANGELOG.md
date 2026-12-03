@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Local CI and E0156 timeout diagnosis
+Nix resolved `wrkflw 0.8.0`; local `cargo test --locked`, `cargo build --release --locked`, and the dashboard check completed. An extra `cargo fmt --check` failed on existing formatting (not a hosted-CI gate). Parsed E0156 retry run 46196354635's 48.5 MB artifact: one 134,900 B page emitted 59,588 rows; the next 151,684 B page emitted 67,972 rows before the 14,400 s timeout; third page not started. Peak RSS 1,842,800 KiB. No publisher verification; telemetry preserved at [E0156 retry record](experiments/records/E0156-retry-46196354635.md). Resumable batching required before E0157. Targeted literature scan and LPPIE collision analysis: [research note](research/LITERATURE-2026-12-03.md).
+
 ## 2026-11-27 — E0137 factor reuse; E0138 closure verified
 E0137 added 30,964 nested objects / 4,980 net factors on three 25,143–27,457-byte pages. The 33,701-factor inventory improved 12,507 objects and removed 332,140 overlapping residual bits. Paired flat/tree outputs matched; flat took 39.76 s vs. 101.65 s. Cumulative inventory JSON reached 401,879,209 B. E0138 screened 27,104 partials, with 113 refinements / 81 values, four complete, 2,055 overlapping bits; exact publication validated all refinements and persisted 402,518,851 B cumulative JSON. [E0137 record](experiments/records/E0137.json), [E0138 record](experiments/records/E0138.json).
 

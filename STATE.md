@@ -1,6 +1,6 @@
 # Continuation state — IntegraX
 
-Updated 2026-11-28 UTC. Read [AGENTS.md](AGENTS.md) and this file first; no chat export is needed.
+Updated 2026-12-03 UTC. Read [AGENTS.md](AGENTS.md) and this file first; no chat export is needed.
 
 ## Mission and constraints
 C20 investigates rigorous arithmetic descriptions for large integers, especially enwik9. Use free standard GitHub Actions runners for computation and Nix for reproducibility. No spending, external submission, access or mission changes without owner approval. Preserve the competition-restricted development license and historical MIT grants. See [C20](research/CAMPAIGN-20.md), [registry](research/README.md), [frontier](benchmarks/FRONTIER.md), and [hosted CI](docs/HOSTED-CI.md).
@@ -17,7 +17,7 @@ C20 investigates rigorous arithmetic descriptions for large integers, especially
 - Reuse is measurable but sparse and does not establish rising hit density or compression. Hierarchical bit savings overlap; factor rows, residuals, identifiers, framing and decoder costs must be charged.
 
 ## Resume here
-E0156 [run 46180781976](https://github.com/sguzman/integrax/actions/runs/46180781976) is dispatched for 131–164 KiB pages after the E0155 readback-gate fix; E0157–E0165 continue closure, index controls, archive pricing and child-factor congruence. E0155 is a verified negative archive result (+24 B, decoder source separate). Full plan and limits: [C20](research/CAMPAIGN-20.md). No compression win is verified; no human action is required.
+E0156 is incomplete: primary [46180781976](https://github.com/sguzman/integrax/actions/runs/46180781976) timed out at 10,800 s; retry [46196354635](https://github.com/sguzman/integrax/actions/runs/46196354635) at 14,400 s (exit 124). Parsed retry artifact: one 134,900 B page/59,588 rows, then 67,972 rows from the next 151,684 B page; third page not started. Peak RSS 1,842,800 KiB; no publisher verification. [Telemetry](experiments/records/E0156-retry-46196354635.md). Fix resumable batches before E0157. Local Nix CI: Rust tests/build and dashboard check passed; extra fmt check found existing formatting drift. [Literature scan](research/LITERATURE-2026-12-03.md) records LPPIE collision and tree-compression prior art. Full plan: [C20](research/CAMPAIGN-20.md). No compression win is verified.
 
 ## On-demand context
 Prior checkpoints and complete history remain in [STATE history](docs/history/STATE-through-E0133.md), [through E0128](docs/history/STATE-through-E0128.md), and [through E0117](docs/history/STATE-through-E0117.md). Dashboard deployment is unverified.
