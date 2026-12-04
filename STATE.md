@@ -1,6 +1,6 @@
 # Continuation state — IntegraX
 
-Updated 2026-12-03 UTC. Read [AGENTS.md](AGENTS.md) and this file first; no chat export is needed.
+Updated 2026-12-04 UTC. Read [AGENTS.md](AGENTS.md) and this file first; no chat export is needed.
 
 ## Mission and constraints
 C20 investigates rigorous arithmetic descriptions for large integers, especially enwik9. Use free standard GitHub Actions runners for computation and Nix for reproducibility. No spending, external submission, access or mission changes without owner approval. Preserve the competition-restricted development license and historical MIT grants. See [C20](research/CAMPAIGN-20.md), [registry](research/README.md), [frontier](benchmarks/FRONTIER.md), and [hosted CI](docs/HOSTED-CI.md).
