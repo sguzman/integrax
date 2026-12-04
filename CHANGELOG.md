@@ -3,6 +3,8 @@
 ## 2026-12-04 — E0156 child-hit heterogeneity
 All 185,591 rows show child-source hits only on parents: per-parent rates were 5.81%, 6.45%, and 36.66% across the three pages. The outlier page's hits concentrated in paragraphs (71.10%) and phrases (37.40%). Rates are descriptive; cause and population behavior remain unknown. [Campaign analysis](research/CAMPAIGN-20.md).
 
+E0165's pending exact congruence audit now samples by parent kind as well as child width and position, preserving the observed structural differences without changing its arithmetic acceptance gate.
+
 ## 2026-12-04 — E0156 verified; E0157 residual closure underway
 E0156's hosted retry and publisher completed exact byte/hash, factor/cofactor, child-partition, frozen-control, and snapshot verification. The 131–160 KiB pages produced 185,591 nodes and 78,746 factors, with full-inventory hits on 37.95% of nodes versus 40.40% at E0152; this does not show hit density rising with scale. Product-tree snapshots matched flat snapshots but were 8.27× slower. Research JSON is side information, not an archive; no compression gain is established. E0157's 90-minute run timed out and its partial output (597 improved residuals, 11,017 bits) is preserved as unverified; an extended retry is running. See [campaign analysis](research/CAMPAIGN-20.md) and [E0157 partial artifact](experiments/records/E0157-run-47297628423-partial/). The Dec 4 targeted scan adds a formal negative result and adjacent prior art in [literature notes](research/LITERATURE-2026-12-04.md).
 
