@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 — E0156 child-hit heterogeneity
+Source inspection confirmed the saved `child_hits` counts every node, while parent-only hits use a separate counter. The three E0156 pages had child-hit incidences of 1.08%, 1.13%, and 12.35% per node. This small descriptive sample does not establish a cause or population rate; later analysis should preserve page and object-class strata. [Campaign analysis](research/CAMPAIGN-20.md).
+
 ## 2026-12-04 — E0156 verified; E0157 residual closure underway
 E0156's hosted retry and publisher completed exact byte/hash, factor/cofactor, child-partition, frozen-control, and snapshot verification. The 131–160 KiB pages produced 185,591 nodes and 78,746 factors, with full-inventory hits on 37.95% of nodes versus 40.40% at E0152; this does not show hit density rising with scale. Product-tree snapshots matched flat snapshots but were 8.27× slower. Research JSON is side information, not an archive; no compression gain is established. E0157's 90-minute run timed out and its partial output (597 improved residuals, 11,017 bits) is preserved as unverified; an extended retry is running. See [campaign analysis](research/CAMPAIGN-20.md) and [E0157 partial artifact](experiments/records/E0157-run-47297628423-partial/). The Dec 4 targeted scan adds a formal negative result and adjacent prior art in [literature notes](research/LITERATURE-2026-12-04.md).
 
