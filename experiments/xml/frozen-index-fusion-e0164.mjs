@@ -13,7 +13,7 @@ assert.equal(manifest.corpus_sha256,'159b85351e5f76e60cbe32e04c677847a9ecba3adc7
 const indexShards=manifest.index.shards;
 const firstStage=new Map(),cumulative=new Set(),stageTrees=[];
 const basePrimes=[];
-for(let p=2;p<=97;p++)if(!basePrimes.some(q=>q*q<=p&&p%q===0))basePrimes.push(BigInt(p));
+for(let p=2;p<=97;p++){const bp=BigInt(p);if(!basePrimes.some(q=>q*q<=bp&&bp%q===0n))basePrimes.push(bp)}
 const baseSet=new Set(basePrimes);
 function productTree(xs){
  if(!xs.length)return null;
