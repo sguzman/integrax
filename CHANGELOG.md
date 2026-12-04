@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 — E0156 verified; E0157 residual closure underway
+E0156's hosted retry and publisher completed exact byte/hash, factor/cofactor, child-partition, frozen-control, and snapshot verification. The 131–160 KiB pages produced 185,591 nodes and 78,746 factors, with full-inventory hits on 37.95% of nodes versus 40.40% at E0152; this does not show hit density rising with scale. Product-tree snapshots matched flat snapshots but were 8.27× slower. Research JSON is side information, not an archive; no compression gain is established. E0157's 90-minute run timed out and its partial output (597 improved residuals, 11,017 bits) is preserved as unverified; an extended retry is running. See [campaign analysis](research/CAMPAIGN-20.md) and [E0157 partial artifact](experiments/records/E0157-run-47297628423-partial/). The Dec 4 targeted scan adds a formal negative result and adjacent prior art in [literature notes](research/LITERATURE-2026-12-04.md).
+
 ## 2026-12-03 — E0160/E0164 resilient acquisition
 The later gated E0160 measurement, retry, publication and E0164 comparison workflows now retry transient corpus transfers and resume mirror-specific partial ZIPs. All four workflow files pass local `wrkflw validate`.
 
