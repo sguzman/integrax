@@ -1,0 +1,51 @@
+{
+  "experiment": "E0156 page-start selection preflight",
+  "status": "verified local page-selection preflight",
+  "source_revision": "da7f240b870436bc70bec0ab9c67924e8dcf82d6",
+  "corpus_bytes": 1000000000,
+  "corpus_sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+  "inventory_manifest_sha256": "9fb04199771870ce37c2ac16c54849f6e2c2634d93a9e4d0aa65d4c29d3212db",
+  "indexed_page_offsets": 54,
+  "requested_width_bytes": [
+    131072,
+    163840
+  ],
+  "selections": [
+    {
+      "requested_start": 200000000,
+      "scanned_pages": 7620,
+      "selected": {
+        "offset": 249487939,
+        "width": 134900
+      }
+    },
+    {
+      "requested_start": 600000000,
+      "scanned_pages": 6176,
+      "selected": {
+        "offset": 625287218,
+        "width": 152122
+      }
+    },
+    {
+      "requested_start": 850000000,
+      "scanned_pages": 1161,
+      "selected": {
+        "offset": 853197550,
+        "width": 149308
+      }
+    },
+    {
+      "requested_start": 900000000,
+      "scanned_pages": 36059,
+      "selected": null
+    }
+  ],
+  "node_version": "v24.22.3",
+  "platform": "linux",
+  "arch": "x64",
+  "elapsed_ms": 765.700701,
+  "command": "IX_SOURCE_REV=<commit> nix develop --no-update-lock-file --command node experiments/xml/e0156-page-selection-preflight.mjs data/enwik9 inventory/manifest.json experiments/records/E0156-page-selection-preflight-2026-12-03.json",
+  "verification": "Replayed the E0156 byte-exact <page> boundary and target-width search over the SHA-256-pinned local corpus, excluding indexed page offsets from inventory/manifest.json.",
+  "limitations": "This checks page selection only; it does not run E0156 factoring or independently retrieve the failed hosted page-900 log."
+}
