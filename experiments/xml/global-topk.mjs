@@ -1,4 +1,6 @@
 export function selectTopK(items,limit,maximum,excluded,compare){
+  if(!Number.isInteger(limit)||limit<0)throw new RangeError('limit must be a non-negative integer');
+  if(limit===0)return [];
   const heap=[];
   const better=(a,b)=>compare(a,b)<0;
   const worse=(a,b)=>better(b,a);
