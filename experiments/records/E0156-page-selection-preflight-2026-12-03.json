@@ -1,7 +1,8 @@
 {
   "experiment": "E0156 page-start selection preflight",
   "status": "verified local page-selection preflight",
-  "source_revision": "da7f240b870436bc70bec0ab9c67924e8dcf82d6",
+  "factorer_source_revision": "40391e8e1647c9501327cb60a20c7eeaf0ab5522",
+  "preflight_script_sha256": "e9f54fb1755d432f904ba942a4e1a2e25bef09dc7cc0ba2b8e7d6a2e5145240d",
   "corpus_bytes": 1000000000,
   "corpus_sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
   "inventory_manifest_sha256": "9fb04199771870ce37c2ac16c54849f6e2c2634d93a9e4d0aa65d4c29d3212db",
@@ -44,8 +45,8 @@
   "node_version": "v24.22.3",
   "platform": "linux",
   "arch": "x64",
-  "elapsed_ms": 765.700701,
-  "command": "IX_SOURCE_REV=<commit> nix develop --no-update-lock-file --command node experiments/xml/e0156-page-selection-preflight.mjs data/enwik9 inventory/manifest.json experiments/records/E0156-page-selection-preflight-2026-12-03.json",
+  "elapsed_ms": 739.7656549999999,
+  "command": "IX_FACTORER_REV=40391e8e1647c9501327cb60a20c7eeaf0ab5522 nix develop --no-update-lock-file --command node experiments/xml/e0156-page-selection-preflight.mjs data/enwik9 inventory/manifest.json experiments/records/E0156-page-selection-preflight-2026-12-03.json",
   "verification": "Replayed the E0156 byte-exact <page> boundary and target-width search over the SHA-256-pinned local corpus, excluding indexed page offsets from inventory/manifest.json.",
   "limitations": "This checks page selection only; it does not run E0156 factoring or independently retrieve the failed hosted page-900 log."
 }
