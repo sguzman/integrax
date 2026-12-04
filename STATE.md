@@ -6,7 +6,7 @@ Updated 2026-12-03 UTC. Read [AGENTS.md](AGENTS.md) and this file first; no chat
 C20 investigates rigorous arithmetic descriptions for large integers, especially enwik9. Use free standard GitHub Actions runners for computation and Nix for reproducibility. No spending, external submission, access or mission changes without owner approval. Preserve the competition-restricted development license and historical MIT grants. See [C20](research/CAMPAIGN-20.md), [registry](research/README.md), [frontier](benchmarks/FRONTIER.md), and [hosted CI](docs/HOSTED-CI.md).
 
 ## Accepted evidence and limits
-- E0119–E0144: multi-scale inventory/closure/index controls; product-tree search was 2.83× slower (E0142); all-children rule saved 0.63% of checks and ran ~7× slower (E0143). Records are linked from C20.
+- E0119–E0144: inventory/closure/index controls; product-tree 2.83× slower (E0142); all-children saved 0.63% of checks and ran ~7× slower (E0143).
 - E0147–E0149 completed the XML candidate census for enwik9: 243,426 pages, 2,686,415 XML starts, 379,135,343 candidate nodes. E0152 brings indexed coverage to 373,146/379,135,343 (0.09842%); census complete, factoring sparse.
 - E0145–E0150: sparse residual refinement and a noncausal width association; E0150 cumulative research JSON was 717,953,786 B, not an archive.
 - E0151: flat/tree matched on 1,766 residuals; tree 2.68× slower.
