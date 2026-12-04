@@ -19,7 +19,7 @@ const artifacts=readdirSync(inputDir,{withFileTypes:true})
  .map(x=>({name:x.name,path:join(inputDir,x.name)})).sort((a,b)=>a.name.localeCompare(b.name));
 assert.equal(artifacts.length,3,'expected exactly three successful page artifacts');
 const pages=[],pageOffsets=new Set();
-let nodes=0,seeded=null,mode=null;
+let nodes=0,seeded=null,mode=null,selector=null;
 const versions={nix:new Set(),node:new Set()};
 
 for(const artifact of artifacts){
@@ -48,6 +48,8 @@ for(const artifact of artifacts){
  assert.equal(summary.nodes,rows,`${artifact.name}: row count mismatch`);
  assert.equal(pageEvents.length,1,`${artifact.name}: expected one page summary`);
  assert.equal(pageEvents[0].stats.nodes,rows,`${artifact.name}: page row count mismatch`);
+ assert.equal(summary.global_selector??'sort',pageEvents[0].global_selector??'sort',`${artifact.name}: selector summary mismatch`);
+ if((summary.global_selector??'sort')==='heap')assert(Number.isFinite(pageEvents[0].stats.global_selection_ms),`${artifact.name}: missing heap timing`);
  assert.deepEqual(summary.target_page_width_bytes,[131072,163840]);
  assert.equal(pageEvents[0].offset,summary.pages[0].offset);
  assert.equal(pageEvents[0].width,summary.pages[0].width);
@@ -57,6 +59,7 @@ for(const artifact of artifacts){
  assert.equal(snapshotIds.size,1,`${artifact.name}: page used multiple inventory snapshots`);
  if(seeded===null)seeded=summary.seeded_sources;else assert.deepEqual(summary.seeded_sources,seeded);
  if(mode===null)mode=summary.frozen_control_mode;else assert.equal(summary.frozen_control_mode,mode);
+ if(selector===null)selector=summary.global_selector??'sort';else assert.equal(summary.global_selector??'sort',selector);
  pages.push({summary,page:pageEvents[0],nodes:rows,artifact:artifact.name});
  nodes+=rows;
 }
@@ -74,6 +77,7 @@ const summary={
  nodes,
  candidate_algorithm:'flat-scan',
  frozen_control_mode:mode,
+ global_selector:selector,
  fused_control_metrics:null,
  target_page_width_bytes:[131072,163840],
  seeded_sources:seeded,

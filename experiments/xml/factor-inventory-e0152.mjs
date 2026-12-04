@@ -2,13 +2,16 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {deflateRawSync,inflateRawSync,gzipSync} from 'node:zlib';
+import {selectTopK} from './global-topk.mjs';
 const MAX=8*1024*1024,DEPTH=32;
 const EXPERIMENT=process.env.IX_C20_EXPERIMENT??'E0152';
 const FROZEN_MODE=process.env.IX_C20_FROZEN_MODE??'nested';
+const GLOBAL_SELECTOR=process.env.IX_C20_GLOBAL_SELECTOR??'sort';
 const PAGE_MIN=Number(process.env.IX_C20_PAGE_MIN??65536),PAGE_MAX=Number(process.env.IX_C20_PAGE_MAX??81920);
 const PAGE_STARTS=JSON.parse(process.env.IX_C20_PAGE_STARTS??'[200000000,600000000,900000000]');
 assert(['E0152','E0156','E0160'].includes(EXPERIMENT));assert(Number.isSafeInteger(PAGE_MIN)&&Number.isSafeInteger(PAGE_MAX)&&PAGE_MIN>0&&PAGE_MAX>=PAGE_MIN);assert(Array.isArray(PAGE_STARTS)&&PAGE_STARTS.length>=1&&PAGE_STARTS.length<=3);
 assert(['nested','fused'].includes(FROZEN_MODE));
+assert(['sort','heap'].includes(GLOBAL_SELECTOR));
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const B=(...parts)=>Buffer.concat(parts);
 function u(n){assert(Number.isSafeInteger(n)&&n>=0&&n<=MAX);const a=[];do{let v=n%128;n=Math.floor(n/128);a.push(v+(n?128:0))}while(n);return Buffer.from(a)}
@@ -180,7 +183,7 @@ function hits(n,node,out,stats=null){
 }
 function analyze(n,childRows,id){
  const attempted={base:[],child:[],global:[],cold:[]},valueSeen=seenValues.has(n);
- if(n<=1n){seenValues.add(n);return {value_seen:valueSeen,factors:[],q:n,attempted,base_bits:BIT(n),child_bits:BIT(n),reuse_bits:BIT(n),full_bits:BIT(n),snapshot_bits:BIT(n),flat_snapshot_bits:BIT(n),tree_snapshot_bits:BIT(n),flat_snapshot_ms:0,tree_snapshot_ms:0,tree_gcd_calls:0,snapshot:snapshotId,delta_count:delta.size,cold_bits:BIT(n),rho_steps:0,child_candidates:0,global_candidates:0,inventory_flat_tests:0};}
+ if(n<=1n){seenValues.add(n);return {value_seen:valueSeen,factors:[],q:n,attempted,base_bits:BIT(n),child_bits:BIT(n),reuse_bits:BIT(n),full_bits:BIT(n),snapshot_bits:BIT(n),flat_snapshot_bits:BIT(n),tree_snapshot_bits:BIT(n),flat_snapshot_ms:0,tree_snapshot_ms:0,global_selection_ms:0,tree_gcd_calls:0,snapshot:snapshotId,delta_count:delta.size,cold_bits:BIT(n),rho_steps:0,child_candidates:0,global_candidates:0,inventory_flat_tests:0};}
  const found=[];let q=extract(n,basePrimes,'base',found,attempted.base),baseBits=BIT(q);
  // Prime factors from immediate children, prioritized by how many children contain them.
  // No assumption of inheritance without divisibility; test against the exact parent integer.
@@ -193,7 +196,9 @@ function analyze(n,childRows,id){
  const children=candidates.slice(0,64).map(x=>x.p),excluded=new Set([...basePrimes,...children]);
  q=extract(q,children,'child',found,attempted.child);
  const childBits=BIT(q);
- const globals=[...inv.values()].filter(x=>!excluded.has(x.p)&&x.p<=q).sort(byRank).slice(0,32).map(x=>x.p);
+ const globalStart=performance.now();
+ const globals=GLOBAL_SELECTOR==='heap'?selectTopK(inv.values(),32,q,excluded,byRank).map(x=>x.p):[...inv.values()].filter(x=>!excluded.has(x.p)&&x.p<=q).sort(byRank).slice(0,32).map(x=>x.p);
+ const globalSelectionMs=performance.now()-globalStart;
  q=extract(q,globals,'global',found,attempted.global);
  const reuseBits=BIT(q);
  // Matched cold control: same base extraction and same number of additional attempted
@@ -235,7 +240,7 @@ function analyze(n,childRows,id){
   learn(f.p,id,EXPERIMENT,n);if(!baseSet.has(f.p)&&!snapshotSet.has(f.p))delta.add(f.p)
  }
  seenValues.add(n);
- return {value_seen:valueSeen,factors,q,attempted,base_bits:baseBits,child_bits:childBits,reuse_bits:reuseBits,full_bits:fullBits,snapshot_bits:snapshotBits,flat_snapshot_bits:flatSnapshotBits,tree_snapshot_bits:treeSnapshotBits,flat_snapshot_ms:flatSnapshotMs,tree_snapshot_ms:treeSnapshotMs,tree_gcd_calls:treeStats.gcd_calls,snapshot:snapshotId,delta_count:deltaCount,cold_bits:BIT(control),rho_steps:4096-budget.left,child_candidates:candidates.length,global_candidates:globals.length,inventory_flat_tests:flatTests}
+ return {value_seen:valueSeen,factors,q,attempted,base_bits:baseBits,child_bits:childBits,reuse_bits:reuseBits,full_bits:fullBits,snapshot_bits:snapshotBits,flat_snapshot_bits:flatSnapshotBits,tree_snapshot_bits:treeSnapshotBits,flat_snapshot_ms:flatSnapshotMs,tree_snapshot_ms:treeSnapshotMs,global_selection_ms:globalSelectionMs,tree_gcd_calls:treeStats.gcd_calls,snapshot:snapshotId,delta_count:deltaCount,cold_bits:BIT(control),rho_steps:4096-budget.left,child_candidates:candidates.length,global_candidates:globals.length,inventory_flat_tests:flatTests}
 }
 // Frozen nested inventories; no discoveries from the held-out pages enter these screens.
 const fixedTrees=[];
@@ -277,7 +282,7 @@ function inventoryPage(b,offset){
   if(n.children)for(const c of n.children)row.children.push(assign(c,id,depth+1));
   return row
  }
- const top=assign(root,null,0),results=new Map(),stats={nodes:0,leaves:0,parents:0,new_values:0,parent_new_values:0,full_hit_new_value:0,full_hit_seen_value:0,parent_full_hit_new_value:0,parent_full_hit_seen_value:0,parent_full_hit_distinct_witness:0,full_inventory_hits:0,parent_full_inventory_hits:0,full_bits_removed:0,parent_full_bits_removed:0,inventory_flat_tests:0,complete:0,partial:0,trivial:0,child_hits:0,global_hits:0,parent_child_hits:0,parent_global_hits:0,parent_better_than_cold:0,parent_worse_than_cold:0,parent_equal_cold:0,child_bits_removed:0,global_bits_removed:0},levels={};
+ const top=assign(root,null,0),results=new Map(),stats={nodes:0,leaves:0,parents:0,new_values:0,parent_new_values:0,full_hit_new_value:0,full_hit_seen_value:0,parent_full_hit_new_value:0,parent_full_hit_seen_value:0,parent_full_hit_distinct_witness:0,full_inventory_hits:0,parent_full_inventory_hits:0,full_bits_removed:0,parent_full_bits_removed:0,inventory_flat_tests:0,complete:0,partial:0,trivial:0,child_hits:0,global_hits:0,parent_child_hits:0,parent_global_hits:0,parent_better_than_cold:0,parent_worse_than_cold:0,parent_equal_cold:0,child_bits_removed:0,global_bits_removed:0,global_selection_ms:0},levels={};
  function visit(row){
   const children=row.children.map(visit),n=row.node,w=n.end-n.start,bytes=b.subarray(n.start,n.end),value=integer(bytes);
   if(children.length){let assembled=0n,len=0;for(const child of children){assembled=(assembled<<BigInt(8*child.width))+child.value;len+=child.width}assert.equal(len,w);assert.equal(assembled,value)}
@@ -296,17 +301,17 @@ function inventoryPage(b,offset){
   if(stats.nodes%5000===0)console.error(JSON.stringify({event:`${EXPERIMENT}_PROGRESS`,page_offset:offset,page_width:b.length,nodes:stats.nodes,parents:stats.parents,full_inventory_hits:stats.full_inventory_hits}));
   if(childHit)stats.child_hits++;if(globalHit)stats.global_hits++;
   if(isParent){if(childHit)stats.parent_child_hits++;if(globalHit)stats.parent_global_hits++;stats[f.reuse_bits<f.cold_bits?'parent_better_than_cold':f.reuse_bits>f.cold_bits?'parent_worse_than_cold':'parent_equal_cold']++}
-  stats.child_bits_removed+=f.base_bits-f.child_bits;stats.global_bits_removed+=f.child_bits-f.reuse_bits;stats.inventory_flat_tests+=f.inventory_flat_tests??0;
+  stats.child_bits_removed+=f.base_bits-f.child_bits;stats.global_bits_removed+=f.child_bits-f.reuse_bits;stats.inventory_flat_tests+=f.inventory_flat_tests??0;stats.global_selection_ms+=f.global_selection_ms??0;
   const level=levels[kind]??={nodes:0,complete:0,partial:0,trivial:0,child_hits:0,global_hits:0,bits:0,base_bits:0,reuse_bits:0,remaining_bits:0,cold_bits:0,full_bits:0,full_hits:0};
   level.nodes++;level[status]++;level.child_hits+=Number(childHit);level.global_hits+=Number(globalHit);level.bits+=BIT(value);level.base_bits+=f.base_bits;level.reuse_bits+=f.reuse_bits;level.remaining_bits+=BIT(f.q);level.cold_bits+=f.cold_bits;level.full_bits+=f.full_bits;level.full_hits+=Number(fullHit);
   const fixed=FROZEN_MODE==='fused'?frozenScreenFused(value):frozenScreen(value);
-  const out={event:'FACTOR_OBJECT',fixed_inventory:fixed,id:row.id,parent:row.parent,children:row.children.map(c=>c.id),depth:row.depth,kind,offset:offset+n.start,width:w,byte_sha256:sha(bytes),status,n_bits:BIT(value),value_seen:f.value_seen,factors:f.factors.map(x=>({p:hex(x.p),e:x.e,quality:x.quality,sources:x.sources,prior_witness:x.prior_witness??null,prior_distinct_witness:x.prior_distinct_witness??null})),cofactor:hex(f.q),cofactor_bits:BIT(f.q),base_bits:f.base_bits,child_bits:f.child_bits,reuse_bits:f.reuse_bits,full_bits:f.full_bits,snapshot_bits:f.snapshot_bits,flat_snapshot_bits:f.flat_snapshot_bits,tree_snapshot_bits:f.tree_snapshot_bits,flat_snapshot_ms:f.flat_snapshot_ms,tree_snapshot_ms:f.tree_snapshot_ms,tree_gcd_calls:f.tree_gcd_calls,snapshot:f.snapshot,delta_count:f.delta_count,cold_bits:f.cold_bits,child_candidates:f.child_candidates,global_candidates:f.global_candidates,inventory_flat_tests:f.inventory_flat_tests??0,tested:f.attempted,rho_steps:f.rho_steps,milliseconds:performance.now()-start};
+  const out={event:'FACTOR_OBJECT',fixed_inventory:fixed,id:row.id,parent:row.parent,children:row.children.map(c=>c.id),depth:row.depth,kind,offset:offset+n.start,width:w,byte_sha256:sha(bytes),status,n_bits:BIT(value),value_seen:f.value_seen,factors:f.factors.map(x=>({p:hex(x.p),e:x.e,quality:x.quality,sources:x.sources,prior_witness:x.prior_witness??null,prior_distinct_witness:x.prior_distinct_witness??null})),cofactor:hex(f.q),cofactor_bits:BIT(f.q),base_bits:f.base_bits,child_bits:f.child_bits,reuse_bits:f.reuse_bits,full_bits:f.full_bits,snapshot_bits:f.snapshot_bits,flat_snapshot_bits:f.flat_snapshot_bits,tree_snapshot_bits:f.tree_snapshot_bits,flat_snapshot_ms:f.flat_snapshot_ms,tree_snapshot_ms:f.tree_snapshot_ms,global_selection_ms:f.global_selection_ms,tree_gcd_calls:f.tree_gcd_calls,snapshot:f.snapshot,delta_count:f.delta_count,cold_bits:f.cold_bits,child_candidates:f.child_candidates,global_candidates:f.global_candidates,inventory_flat_tests:f.inventory_flat_tests??0,tested:f.attempted,rho_steps:f.rho_steps,milliseconds:performance.now()-start};
   // Snapshot + postorder delta fully determine extra candidates; capped lists stay explicit.
   console.log(JSON.stringify(out));
   const ret={value,width:w,factors:f.factors};results.set(row.id,ret);return ret
  }
  visit(top);assert.equal(results.size,nodes.length);
- return {offset,width:b.length,sha256:sha(b),root_id:top.id,stats,levels};
+ return {offset,width:b.length,sha256:sha(b),root_id:top.id,global_selector:GLOBAL_SELECTOR,stats,levels};
 }
 // Planted inheritance: A=12, B=18, shared factor 6; use primes outside baseline too.
 const p=101n,A=p*3n,Bb=p*5n,N=A*256n**2n+Bb;
@@ -358,4 +363,4 @@ for(const start of PAGE_STARTS){
  }
   assert(chosen,'no eligible held-out page remains after target');console.error(JSON.stringify({event:`${EXPERIMENT}_PAGE_START`,page_offset:chosen.at,page_width:chosen.end-chosen.at,scanned_pages:scannedPages}));rebuildSnapshot();const result=inventoryPage(full.subarray(chosen.at,chosen.end),chosen.at);pages.push(result);console.error(JSON.stringify({event:`${EXPERIMENT}_PAGE_DONE`,page_offset:result.offset,page_width:result.width,nodes:result.stats.nodes,full_inventory_hits:result.stats.full_inventory_hits}));console.log(JSON.stringify({event:'FACTOR_PAGE',...result}));
 }
-console.log(JSON.stringify({event:`${EXPERIMENT}_FACTOR_INVENTORY_SUMMARY`,pages:pages.map(p=>({offset:p.offset,width:p.width,root_id:p.root_id})),distinct_factors:inv.size,nodes:pages.reduce((n,p)=>n+p.stats.nodes,0),candidate_algorithm:'flat-scan',frozen_control_mode:FROZEN_MODE,fused_control_metrics:FROZEN_MODE==='fused'?fusedControlMetrics:null,target_page_width_bytes:[PAGE_MIN,PAGE_MAX],seeded_sources:['E0095','E0096','E0099','E0103','E0104','E0105','E0106','E0107','E0108','E0109','E0110','E0111','E0112','E0113','E0114','E0115','E0116','E0117','E0119','E0120','E0121','E0122','E0123','E0126','E0128','E0129','E0131','E0132','E0133','E0134','E0135','E0137','E0140','E0144','E0145','E0149',...(EXPERIMENT==='E0156'?['E0152']:[]),...(EXPERIMENT==='E0160'?['E0152','E0156']:[])]}));
+console.log(JSON.stringify({event:`${EXPERIMENT}_FACTOR_INVENTORY_SUMMARY`,pages:pages.map(p=>({offset:p.offset,width:p.width,root_id:p.root_id})),distinct_factors:inv.size,nodes:pages.reduce((n,p)=>n+p.stats.nodes,0),candidate_algorithm:'flat-scan',global_selector:GLOBAL_SELECTOR,frozen_control_mode:FROZEN_MODE,fused_control_metrics:FROZEN_MODE==='fused'?fusedControlMetrics:null,target_page_width_bytes:[PAGE_MIN,PAGE_MAX],seeded_sources:['E0095','E0096','E0099','E0103','E0104','E0105','E0106','E0107','E0108','E0109','E0110','E0111','E0112','E0113','E0114','E0115','E0116','E0117','E0119','E0120','E0121','E0122','E0123','E0126','E0128','E0129','E0131','E0132','E0133','E0134','E0135','E0137','E0140','E0144','E0145','E0149',...(EXPERIMENT==='E0156'?['E0152']:[]),...(EXPERIMENT==='E0160'?['E0152','E0156']:[])]}));

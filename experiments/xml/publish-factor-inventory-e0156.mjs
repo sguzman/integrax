@@ -35,7 +35,7 @@ assert.equal(prior.size,manifest.index.distinct_factors);
 const preexisting=new Set(prior.keys()),newIndex=new Map(),snapshots=[],batchShards=[];
 const baselineSnapshot=[...prior.keys()].filter(p=>p>97n).sort((a,b)=>a<b?-1:a>b?1:0).map(hx);
 const baselineSnapshotId=hash(Buffer.from(baselineSnapshot.join(',')));
-const totals={nodes:0,parents:0,leaves:0,complete:0,partial:0,trivial:0,child_hits:0,global_hits:0,full_inventory_hits:0,child_bits_removed:0,global_bits_removed:0,full_bits_removed:0,inventory_flat_tests:0,tree_gcd_calls:0,flat_snapshot_ms:0,tree_snapshot_ms:0,frozen_e0140_bits:0,flat_snapshot_bits:0,tree_snapshot_bits:0,flat_full_bits:0};
+const totals={nodes:0,parents:0,leaves:0,complete:0,partial:0,trivial:0,child_hits:0,global_hits:0,full_inventory_hits:0,child_bits_removed:0,global_bits_removed:0,full_bits_removed:0,inventory_flat_tests:0,tree_gcd_calls:0,flat_snapshot_ms:0,tree_snapshot_ms:0,global_selection_ms:0,frozen_e0140_bits:0,flat_snapshot_bits:0,tree_snapshot_bits:0,flat_full_bits:0};
 const byKind=new Map(),frozen=Object.fromEntries(stages.map(s=>[s,0]));
 const pageRecords=[],validatedPageEvents=[];let pageParentTotal=0,totalRows=0;
 for(const [offset,artifactName] of [...pages].sort((a,b)=>a[0]-b[0])){
@@ -44,6 +44,12 @@ for(const [offset,artifactName] of [...pages].sort((a,b)=>a[0]-b[0])){
  const pageRows=events.filter(x=>x.event==='FACTOR_OBJECT'),pageEvents=events.filter(x=>x.event==='FACTOR_PAGE');
  const pageSummary=events.findLast(x=>x.event==='E0156_FACTOR_INVENTORY_SUMMARY');
  assert.equal(pageEvents.length,1);assert.equal(pageSummary.nodes,pageRows.length);assert.equal(pageRows.length,pageEvents[0].stats.nodes);
+ const globalSelectionMs=pageEvents[0].stats.global_selection_ms??0;
+ if((pageSummary.global_selector??'sort')==='heap'){
+  assert(Number.isFinite(globalSelectionMs));
+  const rowTotal=pageRows.reduce((sum,row)=>sum+(row.global_selection_ms??0),0);
+  assert(Math.abs(globalSelectionMs-rowTotal)<1e-6,'per-row global selector timing does not sum to page metric');
+ }
  assert.equal(pageEvents[0].offset,offset);assert.equal(pageSummary.pages.length,1);
  validatedPageEvents.push(pageEvents[0]);
  totalRows+=pageRows.length;pageParentTotal+=pageEvents[0].stats.parents;
@@ -76,6 +82,7 @@ for(const [offset,artifactName] of [...pages].sort((a,b)=>a[0]-b[0])){
   bitsRemoved+=row.reuse_bits-row.full_bits;
   totals.inventory_flat_tests+=row.inventory_flat_tests??0;
   totals.tree_gcd_calls+=row.tree_gcd_calls??0;totals.flat_snapshot_ms+=row.flat_snapshot_ms??0;totals.tree_snapshot_ms+=row.tree_snapshot_ms??0;
+  totals.global_selection_ms+=row.global_selection_ms??0;
   totals.nodes++;totals[row.children.length?'parents':'leaves']++;totals[row.status]++;
   totals.child_bits_removed+=row.base_bits-row.child_bits;totals.global_bits_removed+=row.child_bits-row.reuse_bits;totals.full_bits_removed+=row.reuse_bits-row.full_bits;
   const k=byKind.get(row.kind)??{nodes:0,parents:0,bits:0,remaining_bits:0,full_bits_removed:0,full_hits:0};
@@ -92,7 +99,7 @@ for(const [offset,artifactName] of [...pages].sort((a,b)=>a[0]-b[0])){
   writeFileSync(path,JSON.stringify({batch:ID,page:offset,rows:part})+'\n');
   shardFiles.push(path);batchShards.push({path,offset,rows:part.length,width,sha256:hash(bytes),root_id:rootId});
  }
- pageRecords.push({offset,width,sha256:hash(bytes),root_id:rootId,nodes:pageRows.length,parents,full_inventory_hits:fullHits,child_hits:childHits,global_hits:globalHits,full_bits_removed:bitsRemoved,shards:shardFiles.length});
+ pageRecords.push({offset,width,sha256:hash(bytes),root_id:rootId,nodes:pageRows.length,parents,full_inventory_hits:fullHits,child_hits:childHits,global_hits:globalHits,full_bits_removed:bitsRemoved,global_selection_ms:globalSelectionMs,shards:shardFiles.length});
 }
 const oldSpans=manifest.batches.flatMap(b=>b.shards);
 for(let i=0;i<pageRecords.length;i++){
@@ -101,6 +108,8 @@ for(let i=0;i<pageRecords.length;i++){
  for(let j=0;j<i;j++){const q=pageRecords[j];assert(p.offset>=q.offset+q.width||q.offset>=p.offset+p.width,`selected pages overlap at ${p.offset}/${q.offset}`)}
 }
 assert.equal(totals.nodes,summary.nodes);
+assert(new Set(validatedPageEvents.map(x=>x.global_selector??'sort')).size===1,'page global selectors differ');
+assert.equal(validatedPageEvents[0].global_selector??'sort',summary.global_selector??'sort');
 assert.equal(totals.flat_snapshot_bits,totals.tree_snapshot_bits);
 totals.flat_stage_extra_bits_removed=totals.frozen_e0140_bits-totals.flat_full_bits;assert(totals.flat_stage_extra_bits_removed>=0);
 assert.equal(totals.parents,pageParentTotal);
@@ -138,7 +147,7 @@ const indexPaths=unique(manifest.index.shards.map(s=>s.path));
 const refinementPaths=unique((manifest.refinements??[]).map(x=>x.path));
 const byteSum=paths=>paths.reduce((n,p)=>n+statSync(p).size,0);
 const storage={corpus_bytes:corpus.length,new_object_json_bytes:byteSum(batchShards.map(s=>s.path)),new_index_json_bytes:byteSum(indexFiles.map(s=>s.path)),cumulative_object_json_bytes:byteSum(objectPaths),cumulative_factor_index_json_bytes:byteSum(indexPaths),cumulative_snapshot_json_bytes:byteSum(snapshotPaths),cumulative_refinement_json_bytes:byteSum(refinementPaths),cumulative_inventory_json_bytes:byteSum(unique([...objectPaths,...indexPaths,...snapshotPaths,...refinementPaths])),accounting:'Repository JSON research side information only; this is not an encoded archive or a corpus partition. Seed records and experiment reports are excluded.'};
-const record={id:ID,campaign:'C20',status:'verified',revision,run_id:runId,corpus_sha256:sha,nix_version:readFileSync(join(artifactDirs[0],'E0156.nix-version'),'utf8').trim(),node_version:readFileSync(join(artifactDirs[0],'E0156.node-version'),'utf8').trim(),command:`three matrix jobs: timeout --kill-after=10s ${timeoutSeconds}s env IX_C20_EXPERIMENT=E0156 IX_C20_PAGE_MIN=131072 IX_C20_PAGE_MAX=163840 IX_C20_PAGE_STARTS=[one configured start] nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/factor-inventory-e0152.mjs data/enwik9`,shards:batchShards,index_delta_shards:indexFiles,snapshots:snapshotPath,pages:pageRecords,aggregate:totals,levels:Object.fromEntries([...byKind].sort(([a],[b])=>a.localeCompare(b))),frozen,summary:{...summary},storage,wall_seconds:wallSeconds,measurement_runner_seconds:runnerSeconds,peak_rss_kib:peakRss,target_page_width_bytes:[131072,163840],inventory_model:'Each held-out page uses the same verified pre-E0156 factor inventory plus factors discovered bottom-up within that page. Factors discovered in one held-out page are not used to factor another page; the publisher unions all exact verified factors after independent page validation.',candidate_algorithm:'flat-scan for fixed accumulated inventory and in-page delta; balanced product trees retained for frozen controls',product_recheck:'Publication re-read all hosted rows, matched each byte span and SHA-256 against enwik9, checked each exact factor/cofactor product, verified every ordered child partition by radix-256 concatenation, checked all twenty nested frozen inventory controls through E0144 and E0149 and all page snapshots, then reconstructed the cumulative factor index.'};
+const record={id:ID,campaign:'C20',status:'verified',revision,run_id:runId,corpus_sha256:sha,nix_version:readFileSync(join(artifactDirs[0],'E0156.nix-version'),'utf8').trim(),node_version:readFileSync(join(artifactDirs[0],'E0156.node-version'),'utf8').trim(),command:`three matrix jobs: timeout --kill-after=10s ${timeoutSeconds}s env IX_C20_EXPERIMENT=E0156 IX_C20_GLOBAL_SELECTOR=${summary.global_selector} IX_C20_PAGE_MIN=131072 IX_C20_PAGE_MAX=163840 IX_C20_PAGE_STARTS=[one configured start] nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/factor-inventory-e0152.mjs data/enwik9`,shards:batchShards,index_delta_shards:indexFiles,snapshots:snapshotPath,pages:pageRecords,aggregate:totals,levels:Object.fromEntries([...byKind].sort(([a],[b])=>a.localeCompare(b))),frozen,summary:{...summary},storage,wall_seconds:wallSeconds,measurement_runner_seconds:runnerSeconds,peak_rss_kib:peakRss,target_page_width_bytes:[131072,163840],inventory_model:'Each held-out page uses the same verified pre-E0156 factor inventory plus factors discovered bottom-up within that page. Factors discovered in one held-out page are not used to factor another page; the publisher unions all exact verified factors after independent page validation.',candidate_algorithm:`flat-scan for fixed accumulated inventory and in-page delta; ${summary.global_selector} selection for top-32 global candidates; balanced product trees retained for frozen controls`,product_recheck:'Publication re-read all hosted rows, matched each byte span and SHA-256 against enwik9, checked each exact factor/cofactor product, verified every ordered child partition by radix-256 concatenation, checked all twenty nested frozen inventory controls through E0144 and E0149 and all page snapshots, then reconstructed the cumulative factor index.'};
 writeFileSync(RECORD,JSON.stringify(record,null,2)+'\n');
 writeFileSync('inventory/manifest.json',JSON.stringify(manifest,null,2)+'\n');
 console.log(JSON.stringify({event:'E0156_PUBLICATION',nodes:totals.nodes,parents:totals.parents,new_factors:newIndex.size,distinct_factors:prior.size,object_shards:batchShards.length,index_shards:indexFiles.length,pages:pageRecords,inventory_flat_tests:totals.inventory_flat_tests,outputs:[RECORD,snapshotPath,'inventory/manifest.json']},null,2));

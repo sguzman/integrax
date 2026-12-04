@@ -62,6 +62,7 @@ jobs:
       - name: Factor three fresh 131,072–163,840-byte pages with twenty frozen controls and paired flat/tree scans
         env:
           IX_C20_EXPERIMENT: E0156
+          IX_C20_GLOBAL_SELECTOR: heap
           IX_C20_PAGE_MIN: 131072
           IX_C20_PAGE_MAX: 163840
           IX_C20_PAGE_STARTS: '[${{ matrix.page_start }}]'

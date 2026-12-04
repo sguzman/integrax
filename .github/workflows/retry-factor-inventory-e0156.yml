@@ -38,13 +38,17 @@ jobs:
           set -euo pipefail
           mkdir -p data
           echo 'reused=false' >> "$GITHUB_OUTPUT"
-          if [ -f data/E0156-previous/E0156.COMPLETE ]; then
+          if [ -f data/E0156-previous/E0156.COMPLETE ] &&
+             grep -Fq '"global_selector":"heap"' data/E0156-previous/E0156.jsonl &&
+             grep -Fq '"global_selection_ms":' data/E0156-previous/E0156.jsonl; then
             cp data/E0156-previous/E0156.jsonl data/E0156.jsonl
             cp data/E0156-previous/E0156.time data/E0156.time
             cp data/E0156-previous/E0156.nix-version data/E0156.nix-version
             cp data/E0156-previous/E0156.node-version data/E0156.node-version
             cp data/E0156-previous/E0156.COMPLETE data/E0156.COMPLETE
             echo 'reused=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'Previous artifact is incomplete or uses a different global selector; recomputing this page.'
           fi
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
       - name: Restore verified corpus cache
@@ -87,6 +91,7 @@ jobs:
         if: steps.reuse_page.outputs.reused != 'true'
         env:
           IX_C20_EXPERIMENT: E0156
+          IX_C20_GLOBAL_SELECTOR: heap
           IX_C20_PAGE_MIN: 131072
           IX_C20_PAGE_MAX: 163840
           IX_C20_PAGE_STARTS: '[${{ matrix.page_start }}]'
