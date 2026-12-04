@@ -36,7 +36,7 @@ for(const parent of rows.values()){
  for(const id of parent.children){
   const child=rows.get(id);if(!child){missingChildren.add(id);continue}
   if(child.width>maxWidth||!child.factors?.length)continue;
-  const pos=position(parent,child),w=bandOf(child.width),parentKind=parent.kind??'unknown',key=JSON.stringify([parentKind,w,pos]);
+  const pos=position(parent,child),w=bandOf(child.width),pageOffset=parent.id.split(':')[1],parentKind=parent.kind??'unknown',key=JSON.stringify([pageOffset,parentKind,w,pos]);
   if(!pop.has(key)){pop.set(key,0);heaps.set(key,[])}
   pop.set(key,pop.get(key)+1);
   const digest=sha(Buffer.from(`${parent.id}\n${child.id}`));
@@ -51,7 +51,7 @@ function powMod(a,e,p){let r=1n;while(e){if(e&1)r=r*a%p;a=a*a%p;e>>=1}return r}
 const summaries=new Map();let sampledEdges=0,candidateFactors=0,predictedHits=0,observedHits=0,comparisons=0,totalSampledBytes=0;
 const samples=[];
 for(const [key,heap] of heaps){
- const [parentKind,w,pos]=JSON.parse(key),sample=heap.sort((a,b)=>a.digest.localeCompare(b.digest));
+ const [pageOffset,parentKind,w,pos]=JSON.parse(key),sample=heap.sort((a,b)=>a.digest.localeCompare(b.digest));
  for(const pair of sample){
   const parent=rows.get(pair.parent_id),child=rows.get(pair.child_id);
   assert(parent&&child);assert(child.offset>=parent.offset&&child.offset+child.width<=parent.offset+parent.width);
@@ -71,16 +71,16 @@ for(const [key,heap] of heaps){
    const predicted=context===0n,actual=parentResidue===0n;
    assert.equal(actual,predicted,`factor reuse prediction mismatch ${pair.parent_id}/${pair.child_id}`);
    const primeBand=bits(p)<=16?'1-16':bits(p)<=64?'17-64':bits(p)<=128?'65-128':'129+';
-   const group=`${parentKind}|${w}|${pos}|${primeBand}`;
-   const s=summaries.get(group)??{parent_kind:parentKind,child_width_band:w,child_position:pos,prime_band:primeBand,candidate_factors:0,hits:0,misses:0,quality:{}};
+   const group=`${pageOffset}|${parentKind}|${w}|${pos}|${primeBand}`;
+   const s=summaries.get(group)??{source_page_offset:pageOffset,parent_kind:parentKind,child_width_band:w,child_position:pos,prime_band:primeBand,candidate_factors:0,hits:0,misses:0,quality:{}};
    s.candidate_factors++;s[predicted?'hits':'misses']++;s.quality[f.quality]=(s.quality[f.quality]??0)+1;summaries.set(group,s);
    candidateFactors++;comparisons++;if(predicted)predictedHits++;if(actual)observedHits++
   }
   sampledEdges++;totalSampledBytes+=parent.width+child.width;
-  samples.push({parent_id:parent.id,parent_kind:parentKind,child_id:child.id,child_kind:child.kind??'unknown',child_width:child.width,child_position:pos,byte_sha256_parent:parent.byte_sha256,byte_sha256_child:child.byte_sha256,candidate_factor_count:distinct.size});
+  samples.push({source_page_offset:pageOffset,parent_id:parent.id,parent_kind:parentKind,child_id:child.id,child_kind:child.kind??'unknown',child_width:child.width,child_position:pos,byte_sha256_parent:parent.byte_sha256,byte_sha256_child:child.byte_sha256,candidate_factor_count:distinct.size});
  }
 }
-const result={event:'E0165_CHILD_FACTOR_CONGRUENCE',experiment:'E0165',status:'verified',revision:process.env.GITHUB_SHA??null,run_id:Number(process.env.GITHUB_RUN_ID),corpus_sha256:expectedHash,indexed_objects:loaded,manifest_revision:manifest.batches.at(-1).id,excluded_parent_child_references:missingChildren.size,eligible_pair_population:Object.fromEntries(pop),sample_quota_per_parent_kind_width_position:quota,sampled_edges:sampledEdges,sampled_edges_sha256:sha(Buffer.from(samples.map(x=>`${x.parent_id}\n${x.child_id}`).join('\n'))),sampled_pairs:samples,total_sampled_bytes:totalSampledBytes,candidate_factor_comparisons:candidateFactors,exact_congruence_checks:comparisons,predicted_hits:predictedHits,observed_hits:observedHits,groups:Object.fromEntries(summaries),formula:'For parent bytes x||c||y and p dividing I(c): I(parent) mod p = (I(x)*256^(|c|+|y|)+I(y)) mod p. The stored child factor is reusable exactly when this residue is zero.',interpretation:'Congruence agreement is checked exactly on the deterministic parent-kind/child-width/position-stratified sample. Hit rates are empirical and sample-limited; no uniform-residue probability is assumed. Missing child rows and objects wider than 262144 bytes are outside this analysis.',input:{manifest_indexed_nodes:manifest.indexed_nodes,manifest_sha256:sha(manifestBytes)},index_json_bytes:manifest.index.shards.reduce((n,s)=>n+statSync(s.path).size,0),command:'nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/child-factor-congruence-e0165.mjs data/enwik9',node_version:process.version,nix_version:process.env.NIX_VERSION??null,wall_seconds:(performance.now()-started)/1000,peak_rss_kib:process.resourceUsage().maxRSS};
+const result={event:'E0165_CHILD_FACTOR_CONGRUENCE',experiment:'E0165',status:'verified',revision:process.env.GITHUB_SHA??null,run_id:Number(process.env.GITHUB_RUN_ID),corpus_sha256:expectedHash,indexed_objects:loaded,manifest_revision:manifest.batches.at(-1).id,excluded_parent_child_references:missingChildren.size,eligible_pair_population:Object.fromEntries(pop),sample_quota_per_page_parent_kind_width_position:quota,sampled_edges:sampledEdges,sampled_edges_sha256:sha(Buffer.from(samples.map(x=>`${x.parent_id}\n${x.child_id}`).join('\n'))),sampled_pairs:samples,total_sampled_bytes:totalSampledBytes,candidate_factor_comparisons:candidateFactors,exact_congruence_checks:comparisons,predicted_hits:predictedHits,observed_hits:observedHits,groups:Object.fromEntries(summaries),formula:'For parent bytes x||c||y and p dividing I(c): I(parent) mod p = (I(x)*256^(|c|+|y|)+I(y)) mod p. The stored child factor is reusable exactly when this residue is zero.',interpretation:'Congruence agreement is checked exactly on the deterministic source-page/parent-kind/child-width/position-stratified sample. Hit rates are empirical and sample-limited; no uniform-residue probability is assumed. Missing child rows and objects wider than 262144 bytes are outside this analysis.',input:{manifest_indexed_nodes:manifest.indexed_nodes,manifest_sha256:sha(manifestBytes)},index_json_bytes:manifest.index.shards.reduce((n,s)=>n+statSync(s.path).size,0),command:'nix develop --no-update-lock-file --command node --max-old-space-size=4096 experiments/xml/child-factor-congruence-e0165.mjs data/enwik9',node_version:process.version,nix_version:process.env.NIX_VERSION??null,wall_seconds:(performance.now()-started)/1000,peak_rss_kib:process.resourceUsage().maxRSS};
 assert(sampledEdges>0&&candidateFactors>0,'empty parent-child factor sample');
 assert.equal(candidateFactors,comparisons);assert.equal(predictedHits,observedHits);assert.equal(observedHits,Object.values(result.groups).reduce((n,g)=>n+g.hits,0));
 console.log(JSON.stringify(result));
