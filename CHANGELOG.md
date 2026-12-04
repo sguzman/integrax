@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-04 — E0156 child-hit heterogeneity
-All 185,591 rows show child-source hits only on parents: per-parent rates were 5.81%, 6.45%, and 36.66% across the three pages. Conditional on actual child-factor trials, paragraph hit rates were 29.46%, 70.59%, and 99.71%; phrase rates were 3.84%, 3.03%, and 37.41%. Observed differences persist beyond whether candidates were available; causes remain unknown. A 185,039-edge preflight supports E0165 source-page/parent-kind/child-width/position strata (1,450 maximum sample pairs at quota 20). [Campaign analysis](research/CAMPAIGN-20.md).
+All 185,591 rows show child-source hits only on parents: per-parent rates were 5.81%, 6.45%, and 36.66% across the three pages. Conditional on actual child-factor trials, paragraph hit rates were 29.46%, 70.59%, and 99.71%; phrase rates were 3.84%, 3.03%, and 37.41%. Gross child-stage reductions total 355,751 overlapping bits; the third page contributes 325,167. Observed differences persist beyond candidate availability; causes remain unknown. A 185,039-edge preflight supports E0165 source-page/parent-kind/child-width/position strata (1,450 maximum sample pairs at quota 20). [Campaign analysis](research/CAMPAIGN-20.md).
 
 E0165's pending exact congruence audit now samples by source page and parent kind as well as child width and position, preserving observed variation without changing its arithmetic acceptance gate.
 
